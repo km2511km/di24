@@ -7,13 +7,13 @@
     "erstellt_am": "2026-12-12",
     "status": "bereit_zur_pruefung",
     "live_uebertragung": false,
-    "hosting_status": "NOCH_NICHT_LIVE",
+    "hosting_status": "LIVE_GITHUB_PAGES",
     "live_urls": {
-      "salespage_url": null,
-      "thankyou_url": null,
-      "impressum_url": null,
-      "datenschutz_url": null,
-      "widerruf_url": null
+      "salespage_url": "https://km2511km.github.io/di24/",
+      "thankyou_url": "https://km2511km.github.io/di24/danke.html",
+      "impressum_url": "https://km2511km.github.io/di24/impressum.html",
+      "datenschutz_url": "https://km2511km.github.io/di24/datenschutz.html",
+      "widerruf_url": "https://km2511km.github.io/di24/widerruf.html"
     }
   },
   "produkt": {
@@ -81,8 +81,7 @@
     }
   ],
   "offene_punkte": [
-    "Live-URLs/Domain noch nicht vergeben (Vercel-URL liefert 404 DEPLOYMENT_NOT_FOUND)",
-    "Digistore24-Konto/API-Konfiguration fehlt (DIGISTORE24_API_KEY/-URL nicht gesetzt)",
-    "Produkt-ID/Checkout-URL entsteht erst mit dem Entwurfs-Push; Button weiter auf #preis"
+    "CTA/Checkout-URL und Digistore24-Produkt-ID folgen nach dem Entwurfs-Push; CTA aktuell #preis",
+    "Digistore24-Konto/API-Konfiguration fehlt (DIGISTORE24_API_KEY/-URL nicht gesetzt)"
   ]
 }
