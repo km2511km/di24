@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "agent": "03_revenue_strategist",
+    "modus": "INITIAL_BUILD",
+    "gewichtung": {
+      "umsatz_zahlungsbereitschaft": 0.45,
+      "marktnachfrage_dringlichkeit": 0.3,
+      "umsetzbarkeit": 0.25
+    },
+    "aktueller_gewinner": "A1",
+    "format": "digital_guide_and_system",
+    "preis_eur": 29
+  },
+  "ranking": [
+    {
+      "id": "A1",
+      "scores": {
+        "umsatz_zahlungsbereitschaft": 4,
+        "marktnachfrage_dringlichkeit": 5,
+        "umsetzbarkeit": 4
+      },
+      "gewichtet": 4.3,
+      "rang": 1
+    },
+    {
+      "id": "C1",
+      "scores": {
+        "umsatz_zahlungsbereitschaft": 4,
+        "marktnachfrage_dringlichkeit": 4,
+        "umsetzbarkeit": 5
+      },
+      "gewichtet": 4.25,
+      "rang": 2
+    },
+    {
+      "id": "A2",
+      "scores": {
+        "umsatz_zahlungsbereitschaft": 3,
+        "marktnachfrage_dringlichkeit": 4,
+        "umsetzbarkeit": 5
+      },
+      "gewichtet": 3.8,
+      "rang": 3
+    },
+    {
+      "id": "C2",
+      "scores": {
+        "umsatz_zahlungsbereitschaft": 4,
+        "marktnachfrage_dringlichkeit": 3,
+        "umsetzbarkeit": 4
+      },
+      "gewichtet": 3.7,
+      "rang": 4
+    },
+    {
+      "id": "B1",
+      "scores": {
+        "umsatz_zahlungsbereitschaft": 3,
+        "marktnachfrage_dringlichkeit": 4,
+        "umsetzbarkeit": 4
+      },
+      "gewichtet": 3.55,
+      "rang": 5
+    }
+  ],
+  "psychologie_trigger_mapping": [
+    {
+      "trigger": "Verlustaversion",
+      "einsatz": "Was pro Monat an Zeit bei Handarbeit bleibt, in Minuten ausgedrückt — ohne erfundene Beträge."
+    },
+    {
+      "trigger": "Defizit/Status-quo-Bias",
+      "einsatz": "Aktueller Stand (noch nicht automatisiert) vs. Ziel (ein enger Ablauf läuft) — konkreter Mikroschritt statt Drohung."
+    },
+    {
+      "trigger": "Kontrastprinzip",
+      "einsatz": "Chaotischer Copy-Paste-Cluster vs. ein Ablauf mit Eingang, Prüfschritt, Ausnahme."
+    },
+    {
+      "trigger": "Reziprozität",
+      "einsatz": "Kostenloses Ein-Blatt-Entscheidungsblatt vor dem Bezug."
+    },
+    {
+      "trigger": "Autorität",
+      "einsatz": "Nachvollziehbare Quellen und Methodik, keine erfundene Zertifizierung."
+    },
+    {
+      "trigger": "Konsistenz/Commitment",
+      "einsatz": "Kleiner Erstschritt (Filter ausfüllen) als Vereinbarung."
+    },
+    {
+      "trigger": "Sympathie",
+      "einsatz": "Direkte, verlustfreie Sprache; keine Marketing-Blähde."
+    },
+    {
+      "trigger": "Autonomie/Reaktanz",
+      "einsatz": "Du entscheidest, ob du heute einen Ablauf testest oder weiter wartest — keine Zwangsprophylen."
+    },
+    {
+      "trigger": "Knappheit/Dringlichkeit",
+      "einsatz": "Nur echte, belegbare Aktionen/Fristen; sonst weglassen. Keine erfundenen Limitierungen."
+    },
+    {
+      "trigger": "Social Proof",
+      "einsatz": "Nur echte, überprüfbare Bewertungen/Referenzen; vor Veröffentlichung belegen."
+    }
+  ],
+  "blueprint": {
+    "produktname_vorschlag": "KI-Workflow-Startkit: 5 enge Abläufe für Einsteiger",
+    "zielgruppe": "Solo-Selbstständige/Kleinstbetriebe ohne IT-Person",
+    "problem": "Wiederkehrende Korrespondenz/Dokumente kosten Zeit; Automation wirkt komplex oder erzeugt Mehraufwand durch Prüfen.",
+    "ergebnis": "Ein enger, prüfbarer Ablauf, der nach 60 Minuten eingerichtet ist — mit klaren Grenzen und Aufwandsschätzung.",
+    "module": [
+      {
+        "modul": 1,
+        "name": "Entscheidungsfilter: Lohnt sich dieser Ablauf?",
+        "ziel": "Vor dem Aufbau verhindern, dass Zeit in Automation ohne Netto-Gewinn investiert wird.",
+        "inhalt": "5 Fragen (Frequenz, Struktur, klarer Endpunkt, Prüfaufwand, Ausnahmen), Ampellogik, Arbeitsblatt.",
+        "deliverable": "1 Arbeitsblatt (PDF/Print) + 1 Beispiel ausgefüllt",
+        "aufwand": "S",
+        "loest_kritik": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "modul": 2,
+        "name": "Workflow 1: Anfrage-Aufnahme",
+        "ziel": "Wiederkehrende Erstkontakte standardisieren, ohne menschliche Prüfung zu verlieren.",
+        "inhalt": "Eingang → Kennzeichnung → Vorbereiteter Entwurf → Freigabe → Tracking; Ausnahmen und Sperrlisten.",
+        "deliverable": "1 Workflow mit Schrittfolge, Rollen und Prüfpunkt",
+        "aufwand": "M",
+        "loest_kritik": [
+          "S1",
+          "S6"
+        ]
+      },
+      {
+        "modul": 3,
+        "name": "Workflow 2: Dokumente/Rechnungen sortieren",
+        "ziel": "Reduzierte Tipparbeit bei klaren Kategorien, inklusive Grenzen.",
+        "inhalt": "Kategorien, Quelle, Prüfschritt, Vertraulichkeit, «unbekannt → nicht raten».",
+        "deliverable": "1 Workflow + Kategorienschema",
+        "aufwand": "M",
+        "loest_kritik": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "modul": 4,
+        "name": "Workflow 3: FAQ-/Antwort-Entwürfe",
+        "ziel": "Schnellere, konsistente Antworten mit menschlicher Freigabe.",
+        "inhalt": "Ton/Länge/Zielgruppe, Platzhalter, Verbot erfundener Fakten, Freigabeschritt.",
+        "deliverable": "1 Workflow + 3 Beispielentwürfe",
+        "aufwand": "M",
+        "loest_kritik": [
+          "S3",
+          "S6"
+        ]
+      },
+      {
+        "modul": 5,
+        "name": "Workflow 4: Follow-ups und Erinnerungen",
+        "ziel": "Verpasste Nachfassen reduzieren, ohne Störungen zu erzeugen.",
+        "inhalt": "Timing, Formulierungen, Ausnahmen, Stop-Regel, Prüfaufwand.",
+        "deliverable": "1 Workflow + Formulierungsbibliothek (3 Sätze)",
+        "aufwand": "S",
+        "loest_kritik": [
+          "S2",
+          "S6"
+        ]
+      },
+      {
+        "modul": 6,
+        "name": "Workflow 5: Wochenbericht und Aufwand-Rechner",
+        "ziel": "Netto-Effekt sichtbar machen und Prüfaufwand realistisch bewerten.",
+        "inhalt": "Vorlage, Kennzahlen (geplante/geleistete Minuten), Prüfaufwand, Entscheidung bei/ohne Netto-Gewinn.",
+        "deliverable": "1 Vorlage + Rechner",
+        "aufwand": "S",
+        "loest_kritik": [
+          "S3",
+          "S6"
+        ]
+      },
+      {
+        "modul": 7,
+        "name": "Setup in 60 Minuten und «Nicht automatisieren»",
+        "ziel": "Schnellen ersten Nutzen und klare Grenzen.",
+        "inhalt": "Setup-Reihenfolge, Checkliste, Negativliste, Rollen/Vertraulichkeit, Backup/Export.",
+        "deliverable": "Setup-Checkliste + Negativliste",
+        "aufwand": "S",
+        "loest_kritik": [
+          "S1",
+          "S6"
+        ]
+      }
+    ],
+    "preis_eur": 29,
+    "währung": "EUR",
+    "produkttyp": "digital",
+    "aufwand": "ca. 2–3 Arbeitstage"
+  }
+}

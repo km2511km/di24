@@ -1,0 +1,570 @@
+{
+  "meta": {
+    "agent": "01_revenue_hunter",
+    "modus": "INITIAL_BUILD",
+    "erstellt_am": "2026-12-12",
+    "regionalitaet": "DACH",
+    "quellenregel": "Jede Aussage in user_reviews_analyse trägt Beleg-IDs; quellen_belege enthält die URLs. Nichts ohne Fundstelle.",
+    "anzahl_chancen": 5
+  },
+  "chancen": [
+    {
+      "id": "A1",
+      "feld": "A",
+      "kategorie": "KI-Workflows & Automatisierung für Einsteiger/Selbstständige (DACH)",
+      "produkt_idee": "KI-Workflow-Startkit: Entscheidungsfilter (lohnt sich dieser Ablauf?), 5 enge Standard-Workflows (Anfrage-Aufnahme, Dokumente/Rechnungen sortieren, FAQ-Antworten, Follow-ups, Wochenbericht), Setup-Checkliste, Prüfaufwand-Rechner und «Nicht automatisieren»-Liste. Form: PDF + Markdown, optional Notion-/Sheet-Vorlage.",
+      "zielgruppe": "Solo-Selbstständige und Kleinstbetriebe ohne IT-Person, die wiederkehrende Korrespondenz/Dokumente bearbeiten.",
+      "umsatz_treiber": "Akuter Zeitverlust bei Korrespondenz, Angst vor komplexen Tools, Bedarf an schnellem ersten Selbsthilfeerfolg.",
+      "kaufmotiv": "Ich will weniger Handarbeit, ohne selbst Automation-Engineering zu lernen.",
+      "geschaetzter_preis_eur": 29,
+      "user_reviews_analyse": {
+        "was_ist_gut": [
+          {
+            "behauptung": "Nutzen wird bestätigt, wenn man mit engen, wiederkehrenden Abläufen startet (Intake, FAQ, Follow-ups) und Ausnahmen behält.",
+            "belege": [
+              "S6"
+            ]
+          },
+          {
+            "behauptung": "Einordnung: einfache, wiederholte Aufgaben sind der realistische Einstieg; umfangreiche Agenten rechtfertigen den Aufwand oft nicht.",
+            "belege": [
+              "S2",
+              "S3"
+            ]
+          }
+        ],
+        "was_ist_schlecht_oder_kritik": [
+          {
+            "behauptung": "Workflow-Tools sind für viele zu komplex: Nutzer öffnen den Editor, sehen Knoten/Webhooks und schließen den Tab frustriert.",
+            "belege": [
+              "S1"
+            ]
+          },
+          {
+            "behauptung": "ChatGPT o. Ä. wird als leicht verbesserte Suchmaschine erlebt; Ausgaben müssen kopiert und manuell weiterverarbeitet werden.",
+            "belege": [
+              "S1"
+            ]
+          },
+          {
+            "behauptung": "Ergebnisse sind inkonsistent; ohne die Fähigkeit, den Ablauf vorher manuell zu beschreiben, trägt die Automatisierung nicht.",
+            "belege": [
+              "S2"
+            ]
+          },
+          {
+            "behauptung": "Wenn jede Ausgabe gegengelesen werden muss, überwiegt der Prüfaufwand — der Nutzen kann negativ werden.",
+            "belege": [
+              "S3"
+            ]
+          },
+          {
+            "behauptung": "Der Betrieb und die Wartung der Lösung werden zur zusätzlichen Aufgabe.",
+            "belege": [
+              "S6"
+            ]
+          }
+        ],
+        "was_fehlt_den_nutzern": [
+          {
+            "behauptung": "Ein Entscheidungskriterium, ob ein Ablauf sich überhaupt lohnt (Frequenz, Struktur, klarer Endpunkt, Prüfaufwand).",
+            "belege": [
+              "S1",
+              "S3"
+            ]
+          },
+          {
+            "behauptung": "Enge, konkrete Workflow-Beispiele statt allgemeiner Automation-Lehrbuchinhalte.",
+            "belege": [
+              "S1",
+              "S2"
+            ]
+          },
+          {
+            "behauptung": "Eine Abschätzung des Prüfaufwands und der Wartung vor dem Start.",
+            "belege": [
+              "S3",
+              "S6"
+            ]
+          },
+          {
+            "behauptung": "DACH-/Deutschkontext und Alltags-Tools statt reiner Englisch-Plattform-Demos.",
+            "belege": [
+              "S1",
+              "S6"
+            ]
+          }
+        ]
+      },
+      "quellen_belege": [
+        {
+          "id": "S1",
+          "url": "https://www.reddit.com/r/automation/comments/1uqn3ex/unpopular_opinion_90_of_small_businesses_cant_use/",
+          "quelle": "Reddit r/automation, «Unpopular opinion: 90% of small businesses can't use Make or n8n…»",
+          "was_es_belegt": "Komplexität der Workflow-Tools, Abbrechen im Editor, ChatGPT als reine Suchmaschine, Copy-Paste statt Ausführung"
+        },
+        {
+          "id": "S2",
+          "url": "https://www.reddit.com/r/n8n/comments/1m788m8/6_months_as_freelancer_in_workflow_automation_my/",
+          "quelle": "Reddit r/n8n, «6 months as freelancer in workflow automation, my takes»",
+          "was_es_belegt": "Inkonsistenz der Ergebnisse, Buzzword-Effekt, Voraussetzung dass man den Ablauf vorher manuell formulieren kann"
+        },
+        {
+          "id": "S3",
+          "url": "https://www.reddit.com/r/AI_Agents/comments/1wd8ylb/what_is_one_ai_agent_workflow_that_looked_useful/",
+          "quelle": "Reddit r/AI_Agents, «What is one AI agent workflow that looked useful but turned out to be a bad idea?»",
+          "was_es_belegt": "Prüfaufwand kann den Zeitgewinn aufzehren; autonome Workflows mit Review pro Ausgabe sind ein Rotflag"
+        },
+        {
+          "id": "S6",
+          "url": "https://www.reddit.com/r/Solopreneur/comments/1rkcl8n/comment/o8jr3kr/",
+          "quelle": "Reddit r/Solopreneur, Kommentar zur Diskussion «Can AI workflow automation realistically help solo business owners?»",
+          "was_es_belegt": "Wartung und Betreuung können zur zusätzlichen Aufgabe werden; Nutzen hängt an Einfachheit und Alltags-Tools"
+        }
+      ],
+      "digistore24_konform": true,
+      "sicherheitsgrenze": "Keine Heil-/Einkommensversprechen; kein Anspruch auf automatische Einreichung oder steuerrechtliche Prüfung.",
+      "quality_gate": {
+        "kritik_ohne_beleg": 0,
+        "belegt": true
+      }
+    },
+    {
+      "id": "A2",
+      "feld": "A",
+      "kategorie": "Prompt-Systeme für wiederkehrende Geschäftstexte (DACH)",
+      "produkt_idee": "Prompt-System statt Bibliothek: 12 kurze Prompts für Angebote, Kundenanfragen, interne Docs, mit je einem Testfall, passender Technik und Anpassungsanleitung; Versions-/Testlog; «beispiel statt fertiger Text»-Regel.",
+      "zielgruppe": "Selbstständige und kleine Teams, die wiederkehrende Texte schreiben und menschliche Stimme halten wollen.",
+      "umsatz_treiber": "Zeit bei Standardtexten, Unsicherheit beim Formulieren, Wunsch vorhersehbare Qualität.",
+      "kaufmotiv": "Ich brauche keine 500 Prompts, sondern ein paar, die bei mir geprüft funktionieren.",
+      "geschaetzter_preis_eur": 24,
+      "user_reviews_analyse": {
+        "was_ist_gut": [
+          {
+            "behauptung": "Bibliotheken können als Inspirationsquelle nützlich sein; Platzhalter erleichtern Anpassung.",
+            "belege": [
+              "S5"
+            ]
+          },
+          {
+            "behauptung": "Analyse von Struktur, Constraints und Formulierungen wird als sinnvoll beschrieben — Kopieren nicht.",
+            "belege": [
+              "S4"
+            ]
+          }
+        ],
+        "was_ist_schlecht_oder_kritik": [
+          {
+            "behauptung": "Kopierte Templates passen oft nicht zum eigenen Kontext; Ergebnisse können schlechter sein als ein eigener roter Draft.",
+            "belege": [
+              "S4"
+            ]
+          },
+          {
+            "behauptung": "Fehlt versioniertes Testing, bleibt unklar, welche Variante bei welchem Modell/Kontext funktioniert.",
+            "belege": [
+              "S4",
+              "S7"
+            ]
+          },
+          {
+            "behauptung": "Bibliotheken wirken zu generisch oder überladen; passende Prompts sind schwer zu finden.",
+            "belege": [
+              "S5"
+            ]
+          },
+          {
+            "behauptung": "Fehlende klare Anleitungen/Beispiele führen zu mehr Anpassungszeit als Nutzen.",
+            "belege": [
+              "S5"
+            ]
+          }
+        ],
+        "was_fehlt_den_nutzern": [
+          {
+            "behauptung": "Testfälle und ein einfaches Versions-/Testlog statt statischer Textblöcke.",
+            "belege": [
+              "S4",
+              "S7"
+            ]
+          },
+          {
+            "behauptung": "Eine kleine, kuratierte Auswahl mit klaren Anwendungen statt großer Kategorieübersicht.",
+            "belege": [
+              "S5"
+            ]
+          },
+          {
+            "behauptung": "Anpassungsanleitung (Ton, Zielgruppe, Länge, Constraints) und Absicherung gegen zu generische Ergebnisse.",
+            "belege": [
+              "S4",
+              "S5"
+            ]
+          }
+        ]
+      },
+      "quellen_belege": [
+        {
+          "id": "S4",
+          "url": "https://www.reddit.com/r/PromptEngineering/comments/1vdpcz3/unpopular_opinion_most_prompt_libraries_make_your/",
+          "quelle": "Reddit r/PromptEngineering, «Unpopular opinion: most 'prompt libraries' make your prompts worse, not better»",
+          "was_es_belegt": "Kontext-Mismatch bei kopierten Templates, fehlendes versioniertes Testing, Bibliotheken als Beispiel statt fertige Lösung"
+        },
+        {
+          "id": "S5",
+          "url": "https://www.reddit.com/r/PromptEngineering/comments/1lutl3p/have_you_used_or_built_a_prompt_library/",
+          "quelle": "Reddit r/PromptEngineering, «Have you used or built a prompt library?»",
+          "was_es_belegt": "Zu generische oder überladene Bibliotheken, schwer findbare Prompts, fehlende Anleitungen/Beispiele"
+        },
+        {
+          "id": "S7",
+          "url": "https://intenthat.com/ai-prompting-in-2026/",
+          "quelle": "Intent Hat, «AI Prompting in 2026» (Zusammenfassung von Community-Diskussionen)",
+          "was_es_belegt": "Generische «best prompt»-Listen haben abnehmende Wirkung; versioniertes, eigenes System wird empfohlen"
+        }
+      ],
+      "digistore24_konform": true,
+      "sicherheitsgrenze": "Keine Garantie für Ergebnisse; Nutzer bleiben Prüf- und Verantwortung zuständig.",
+      "quality_gate": {
+        "kritik_ohne_beleg": 0,
+        "belegt": true
+      }
+    },
+    {
+      "id": "B1",
+      "feld": "B",
+      "kategorie": "Persönliche Produktivität & Zeitmanagement ohne App-Implementierung",
+      "produkt_idee": "Ein Produktivitäts-System in 20 Minuten: ein Eingangsposten, drei Listen, ein 20-Minuten-Wochenreview, Tool-Audit und Abbruchkriterien. Form: Guide + Vorlagen (Papier/Sheet/Notion) mit Setup-Reihenfolge und Entscheidungsregeln.",
+      "zielgruppe": "Selbstständige und Tätige mit viel Bildschirmarbeit, die bereits mehrere Tools nutzen und keine dritte App suchen.",
+      "umsatz_treiber": "Tool-Überforderung, Setup-Aufwand, Unsicherheit, welches System wirklich passt.",
+      "kaufmotiv": "Ich will nicht noch eine App, sondern eine Regel, die zu meinem Alltag passt.",
+      "geschaetzter_preis_eur": 24,
+      "user_reviews_analyse": {
+        "was_ist_gut": [
+          {
+            "behauptung": "Einfache Tools (Todoist, Microsoft To Do) werden selten mit Komplexitätsbeschwerden verbucht; Nutzer schätzen einfache Erfassung und das Umwandeln von Mails in Aufgaben.",
+            "belege": [
+              "S8",
+              "S9"
+            ]
+          },
+          {
+            "behauptung": "Harvest wird für intuitive Oberfläche und Integrationen gelobt, kritisiert aber Preis, fehlendes Cross-Reporting und deutsche Steuerfragen.",
+            "belege": [
+              "S19"
+            ]
+          }
+        ],
+        "was_ist_schlecht_oder_kritik": [
+          {
+            "behauptung": "Komplexität und Lernkurve: «PhD für eine To-do-Liste», Feature-Bloat, überfüllte Template-Galerie, Doku setzt Vorwissen voraus.",
+            "belege": [
+              "S8",
+              "S20"
+            ]
+          },
+          {
+            "behauptung": "Preis-/Planänderungen und bezahlte Funktionen (z. B. Mobile-Push) erzeugen Rückzug; Setup dauert lange.",
+            "belege": [
+              "S8",
+              "S9"
+            ]
+          },
+          {
+            "behauptung": "Zu viele Apps erzeugen Koordinationsaufwand; Setup zur Pflegeaufgabe; steile Lernkurve führt zum Aufgeben.",
+            "belege": [
+              "S10"
+            ]
+          },
+          {
+            "behauptung": "Zeiterfassung/Überwachung wirkt aufdringlich und fördere Mikromanagement; technische Störungen.",
+            "belege": [
+              "S11"
+            ]
+          }
+        ],
+        "was_fehlt_den_nutzern": [
+          {
+            "behauptung": "Minimale Einrichtung mit klaren Schritten und einer Obergrenze (keine vierte App, wenn das System nicht passt).",
+            "belege": [
+              "S8",
+              "S10"
+            ]
+          },
+          {
+            "behauptung": "Wochenreview-Routine und Entscheidungsregeln, wann ein Tool kommt/geht.",
+            "belege": [
+              "S10"
+            ]
+          },
+          {
+            "behauptung": "Deutsche Preis-/Kontexthinweise und verständliche Doku ohne Vorwissen.",
+            "belege": [
+              "S9",
+              "S11"
+            ]
+          }
+        ]
+      },
+      "quellen_belege": [
+        {
+          "id": "S8",
+          "url": "https://unstar.app/blog/productivity-app-reviews-what-power-users-complain-about-2026",
+          "quelle": "Unstar, «Why Power Users Abandon Notion, Todoist, Trello (2026)» (Auswertung negativer Bewertungen)",
+          "was_es_belegt": "Beschwerdeanteile: Performance 21 %, Preis 18 %, Sync 15 %, UI 12 %, Features 10 %, Komplexität 6 %, Mobile 8 %; Todoist/To Do selten Komplexitätskritik"
+        },
+        {
+          "id": "S9",
+          "url": "https://meetergo.com/blog/zeitmanagement-tool",
+          "quelle": "Meetergo, «Zeitmanagement-Tool finden: 6 Tools für deinen Engpass» (mit OMR-Reviews)",
+          "was_es_belegt": "Todoist 4,49/5 aus 60 Bewertungen; Einrichtungsdauer, Mobile-Push im Bezahl-Tarif, schwere Suche bei vielen Projekten"
+        },
+        {
+          "id": "S10",
+          "url": "https://ones.com/de/blog/best-personal-time-management-apps-productivity-tools.md",
+          "quelle": "Ones, «Gut investierte Zeit: 9 persönliche Zeitmanagement-Apps»",
+          "was_es_belegt": "Zu viele Apps erzeugen Koordinationsaufwand, Setup wird Pflegeaufgabe, steile Lernkurve führt zum Aufgeben"
+        },
+        {
+          "id": "S11",
+          "url": "https://www.g2.com/de/products/time-doctor/reviews",
+          "quelle": "G2, «Time Doctor Bewertungen 2026»",
+          "was_es_belegt": "Aufdringliche Zeiterfassung/Mikromanagement, Komplexität/Überforderung, technische Probleme"
+        },
+        {
+          "id": "S19",
+          "url": "https://omr.com/en/reviews/product/harvest/all",
+          "quelle": "OMR Reviews, «All Harvest reviews»",
+          "was_es_belegt": "3,7/5 aus 13 Bewertungen; Kritik an Preis, fehlendem Cross-Reporting und deutscher Steuerabdeckung"
+        },
+        {
+          "id": "S20",
+          "url": "https://www.softwarefinder.com/project-management-software/notion/reviews?page=18",
+          "quelle": "SoftwareFinder, «Notion Software Reviews» (Seite 18)",
+          "was_es_belegt": "Einrichtung als überwältigend, Vorlagen teils zu komplex, zu viele Optionen für einfache Bedürfnisse"
+        }
+      ],
+      "digistore24_konform": true,
+      "sicherheitsgrenze": "Keine Gesundheits- oder Leistungsversprechen; keine Medizin-/Therapieaussagen.",
+      "quality_gate": {
+        "kritik_ohne_beleg": 0,
+        "belegt": true
+      }
+    },
+    {
+      "id": "C1",
+      "feld": "C",
+      "kategorie": "Hauswartung & Jahres-Checklisten für Heimwerker (DACH)",
+      "produkt_idee": "Hauswartung im Jahreslauf: ein kurzer Plan + vier saisonale Blätter + Sicherheitsseite + Aufgaben-Vorlage mit fünf Feldern + Wartungsprotokoll. Intervalle werden explizit aus Herstelleranleitungen/Verträgen übernommen, nicht aus einem generischen Kalender.",
+      "zielgruppe": "Eigentümer/Mieter mit Einfamilienhaus oder Wohnung, die sichtbare Pflege selbst übernehmen und Facharbeiten klar abgrenzen wollen.",
+      "umsatz_treiber": "Überforderung durch lange Listen, Unsicherheit was erlaubt ist, Wunsch nach Überblick ohne Fachkenntnis.",
+      "kaufmotiv": "Ich will wissen, was im Jahr anfällt — und was ich definitiv nicht selbst machen darf.",
+      "geschaetzter_preis_eur": 24,
+      "user_reviews_analyse": {
+        "was_ist_gut": [
+          {
+            "behauptung": "Ein Plan mit wenigen klaren Aufgaben wird als besser nutzbar beschrieben als eine lange Liste, die niemand öffnet.",
+            "belege": [
+              "S13"
+            ]
+          },
+          {
+            "behauptung": "Vorlagen mit Anleitung und klaren Spalten werden genutzt, wenn sie den Anwendungsfall konkret abbilden.",
+            "belege": [
+              "S12",
+              "S14"
+            ]
+          }
+        ],
+        "was_ist_schlecht_oder_kritik": [
+          {
+            "behauptung": "«Fassade prüfen» ist zu unbestimmt; brauchbar sind Bereich, Beobachtung, nächste Handlung, Person, Termin.",
+            "belege": [
+              "S13"
+            ]
+          },
+          {
+            "behauptung": "Generische Intervalle/Listen erzeugen Überforderung; Pläne zu umfangreich, ungenau oder ohne Zuständigkeit werden nicht genutzt.",
+            "belege": [
+              "S13",
+              "S15"
+            ]
+          },
+          {
+            "behauptung": "Checklisten, die nur «gemacht» dokumentieren, können niemanden nicht bestanden werden; ohne Maßstab/Messwert fehlt der Nachweis.",
+            "belege": [
+              "S12"
+            ]
+          },
+          {
+            "behauptung": "Papier-Checklisten lösen Fälligkeit, Folgeauftrag und Historie nicht zuverlässig; «Nicht OK» geht verloren.",
+            "belege": [
+              "S12"
+            ]
+          }
+        ],
+        "was_fehlt_den_nutzern": [
+          {
+            "behauptung": "Klare Sicherheitsabgrenzung: was Sichtkontrolle ist und was Fachpersonal braucht (Elektro, Gas/Heizung, Wasser, Dach).",
+            "belege": [
+              "S13"
+            ]
+          },
+          {
+            "behauptung": "Schritte mit Maßstab/Pass-Fail, Messwertfeld und Folgeauftrag statt Häkchen.",
+            "belege": [
+              "S12"
+            ]
+          },
+          {
+            "behauptung": "Kurzer Jahresrundgang, Aufgaben-Vorlage mit fünf Feldern und Protokoll, das über den Jahreslauf weiterhilft.",
+            "belege": [
+              "S12",
+              "S13"
+            ]
+          }
+        ]
+      },
+      "quellen_belege": [
+        {
+          "id": "S12",
+          "url": "https://maintmaster.com/de/blog/checkliste-praeventive-instandhaltung",
+          "quelle": "MaintMaster, «Checkliste für die präventive Instandhaltung (kostenlose Vorlage)»",
+          "was_es_belegt": "«Riemen prüfen» kann nie Nicht OK sein; vier Bestandteile pro Schritt, neun Spalten, vier Abschlusscodes, Grenzen von Papier-Checklisten"
+        },
+        {
+          "id": "S13",
+          "url": "https://gartenbaupflege.de/ratgeber/hauspflege/",
+          "quelle": "Gartenbaupflege, «Hauspflege im Jahreslauf: einen eigenen Wartungsplan erstellen»",
+          "was_es_belegt": "Abgrenzung zu Facharbeiten (Verbraucherzentrale), Beobachtung ≠ Diagnose, fünf Felder pro Aufgabe, «Fassade prüfen» zu unbestimmt, kurzer Plan statt langer Liste, keine erfundenen Intervalle"
+        },
+        {
+          "id": "S14",
+          "url": "https://docks.io/vorlagen/wartungsplan/",
+          "quelle": "docks, «Vorlage Wartungsplan (Excel)»",
+          "was_es_belegt": "Häufige Fehler: Tätigkeit zu allgemein, Intervalle ohne Quelle; fünf Schritte zur Vorlage"
+        },
+        {
+          "id": "S15",
+          "url": "https://www.ktb-europe.com/blog/wartungsplan-erstellen/",
+          "quelle": "KTB Europe, «Wartungsplan erstellen: In 8 Schritten»",
+          "was_es_belegt": "Plan zu umfangreich/ungenau/ohne klare Zuständigkeit; Vorlage ersetzt keine anlagenspezifische Ausarbeitung"
+        }
+      ],
+      "digistore24_konform": true,
+      "sicherheitsgrenze": "Keine Anleitungen für Elektro-, Gas-, Heizungs- oder Dacharbeiten; klare Verweisung auf Fachfirma/Hersteller.",
+      "quality_gate": {
+        "kritik_ohne_beleg": 0,
+        "belegt": true
+      }
+    },
+    {
+      "id": "C2",
+      "feld": "C",
+      "kategorie": "Wartungs-Checklisten für kleine Betriebe/Hausverwaltung (Anlagen)",
+      "produkt_idee": "Checklisten-Kit für Anlagen in Intervallen: Kopf (Anlage, Intervall, Freigabe), neun Spalten, vier Abschlusscodes, Pass/Fail-Schritte mit Messwert, Folgeauftrag-Verknüpfung, plus Anleitung zum Schreiben von Schritten und ein Beispiel.",
+      "zielgruppe": "Kleine Betriebe, Hausverwaltungen, Werkstätten mit wenigen Anlagen und ohne CMMS.",
+      "umsatz_treiber": "Nachweisbare Instandhaltung, weniger Ausfälle, weniger verlorene «Nicht OK»-Vorgänge.",
+      "kaufmotiv": "Ich brauche eine prüfbare Liste, die nicht nur ein Häkchen ist.",
+      "geschaetzter_preis_eur": 39,
+      "user_reviews_analyse": {
+        "was_ist_gut": [
+          {
+            "behauptung": "Strukturierte Vorlagen mit Anleitung, Auswahllisten und Beispielen werden als brauchbar beschrieben.",
+            "belege": [
+              "S12",
+              "S14"
+            ]
+          },
+          {
+            "behauptung": "Aufbau aus Kopf, neun Spalten und Abschluss macht Runden nachvollziehbar und auswertbar.",
+            "belege": [
+              "S12"
+            ]
+          }
+        ],
+        "was_ist_schlecht_oder_kritik": [
+          {
+            "behauptung": "«Riemen prüfen» kann nie Nicht OK sein; ohne Maßstab lernt die Checkliste nichts.",
+            "belege": [
+              "S12"
+            ]
+          },
+          {
+            "behauptung": "Papier-Checklisten lösen Fälligkeit, Wiedererfassung von «Nicht OK» und Historie nicht; Historie liegt in Ordnern.",
+            "belege": [
+              "S12"
+            ]
+          },
+          {
+            "behauptung": "Allgemeine Tätigkeiten und Intervalle ohne Quelle sind für konkrete Anlagen unzureichend.",
+            "belege": [
+              "S14",
+              "S15"
+            ]
+          },
+          {
+            "behauptung": "Druckbare Sammel-Checklisten existieren, ersetzen aber keine anlagenspezifische Ausarbeitung.",
+            "belege": [
+              "S15",
+              "S16"
+            ]
+          }
+        ],
+        "was_fehlt_den_nutzern": [
+          {
+            "behauptung": "Anleitung zum Schreiben von Prüfpunkten/Maßstäben und zum Verknüpfen von Folgeaufträgen.",
+            "belege": [
+              "S12"
+            ]
+          },
+          {
+            "behauptung": "Vorlage mit Messwert, Ergebnis, Maßnahme und vier klaren Abschlusscodes.",
+            "belege": [
+              "S12"
+            ]
+          },
+          {
+            "behauptung": "Kurze Beispiele für reale Anlagen und eine klare Abgrenzung, wo Herstellerangaben vorgehen.",
+            "belege": [
+              "S14",
+              "S15"
+            ]
+          }
+        ]
+      },
+      "quellen_belege": [
+        {
+          "id": "S12",
+          "url": "https://maintmaster.com/de/blog/checkliste-praeventive-instandhaltung",
+          "quelle": "MaintMaster, «Checkliste für die präventive Instandhaltung (kostenlose Vorlage)»",
+          "was_es_belegt": "«Riemen prüfen» kann nie Nicht OK sein; vier Bestandteile pro Schritt, neun Spalten, vier Abschlusscodes, Grenzen von Papier-Checklisten"
+        },
+        {
+          "id": "S14",
+          "url": "https://docks.io/vorlagen/wartungsplan/",
+          "quelle": "docks, «Vorlage Wartungsplan (Excel)»",
+          "was_es_belegt": "Häufige Fehler: Tätigkeit zu allgemein, Intervalle ohne Quelle; fünf Schritte zur Vorlage"
+        },
+        {
+          "id": "S15",
+          "url": "https://www.ktb-europe.com/blog/wartungsplan-erstellen/",
+          "quelle": "KTB Europe, «Wartungsplan erstellen: In 8 Schritten»",
+          "was_es_belegt": "Plan zu umfangreich/ungenau/ohne klare Zuständigkeit; Vorlage ersetzt keine anlagenspezifische Ausarbeitung"
+        },
+        {
+          "id": "S16",
+          "url": "https://upkeeppapers.com/de/sheets/",
+          "quelle": "UpKeep Papers, «Wartungsprotokolle und Vorlagen zum Ausdrucken»",
+          "was_es_belegt": "Druckbare Jahres- und Saisons-Checklisten als kommerzielle Konkurrenz (Etsy)"
+        }
+      ],
+      "digistore24_konform": true,
+      "sicherheitsgrenze": "Keine Versprechen auf Ausfallvermeidung; Freigaben/Freischaltungen und Herstellervorgaben bleiben zwingend.",
+      "quality_gate": {
+        "kritik_ohne_beleg": 0,
+        "belegt": true
+      }
+    }
+  ]
+}

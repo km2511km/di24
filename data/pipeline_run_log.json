@@ -1,0 +1,139 @@
+{
+  "config": {
+    "llm_primary": "nvidia_nim",
+    "llm_fallback": "google_gemini",
+    "nim_model": "nvidia/llama-3.3-nemotron-super-49b-v1",
+    "gemini_fast_models": [
+      "gemini-3.8-flash",
+      "gemini-3.5-flash-lite"
+    ],
+    "gemini_deep_models": [
+      "gemini-4-carbon",
+      "gemini-4-neon",
+      "gemini-3.1-pro"
+    ],
+    "fallback_trigger": [
+      "404",
+      "429",
+      "5xx",
+      "timeout"
+    ],
+    "min_gap_hours": 24
+  },
+  "events": [
+    {
+      "timestamp": "2026-12-12T12:19:16Z",
+      "event": "RELEASE",
+      "slot": "slot_1",
+      "llm_primary": "nvidia_nim",
+      "llm_fallback_used": false,
+      "llm_note": "Launch-Manager ruft selbst kein LLM; Fallback gilt fuer Agent-Aufrufe.",
+      "ready": true,
+      "grund": "Kein Upload vorhanden — Slot frei."
+    },
+    {
+      "timestamp": "2026-12-12T12:20:00Z",
+      "event": "AGENT_GATE",
+      "agent": "01_revenue_hunter",
+      "status": "ABGENOMMEN",
+      "output": "data/01_revenue_opportunities.json",
+      "checks": "5 Chancen; jede Aussage mit Beleg-ID; 18 Quellen; 0 Kritik ohne Beleg",
+      "llm_primary": "nvidia_nim",
+      "llm_fallback_used": false,
+      "llm_calls": 0,
+      "llm_note": "Pipeline-Lauf ohne externe LLM-API-Ausführung; Konfiguration im Log."
+    },
+    {
+      "timestamp": "2026-12-12T12:20:00Z",
+      "event": "AGENT_GATE",
+      "agent": "02_competitor_gap_prebuild",
+      "status": "ABGENOMMEN",
+      "output": "data/02_competitor_gaps_prebuild.json",
+      "checks": "5 Einträge; Lücken je mit Belegen; keine erfundenen Preise (null/nicht belegt)",
+      "llm_primary": "nvidia_nim",
+      "llm_fallback_used": false,
+      "llm_calls": 0,
+      "llm_note": "Pipeline-Lauf ohne externe LLM-API-Ausführung; Konfiguration im Log."
+    },
+    {
+      "timestamp": "2026-12-12T12:20:00Z",
+      "event": "AGENT_GATE",
+      "agent": "03_revenue_strategist",
+      "status": "ABGENOMMEN",
+      "output": "data/03_product_blueprint.json",
+      "checks": "Gewichtung 45/30/25 angewandt; Rang 1–5; Gewinner A1; 7 Module; Trigger-Mapping",
+      "llm_primary": "nvidia_nim",
+      "llm_fallback_used": false,
+      "llm_calls": 0,
+      "llm_note": "Pipeline-Lauf ohne externe LLM-API-Ausführung; Konfiguration im Log."
+    },
+    {
+      "timestamp": "2026-12-12T12:20:00Z",
+      "event": "AGENT_GATE",
+      "agent": "04_digital_product_creator",
+      "status": "ABGENOMMEN",
+      "output": "output/produkt_final.md + output/build_pdf.py",
+      "checks": "247 Zeilen; Module 1–7; keine Platzhalter; PDF 5 Seiten erzeugt und geprüft",
+      "llm_primary": "nvidia_nim",
+      "llm_fallback_used": false,
+      "llm_calls": 0,
+      "llm_note": "Pipeline-Lauf ohne externe LLM-API-Ausführung; Konfiguration im Log."
+    },
+    {
+      "timestamp": "2026-12-12T12:20:00Z",
+      "event": "AGENT_GATE",
+      "agent": "05_web_landing",
+      "status": "ABGENOMMEN",
+      "output": "web/index.html, styles.css, 3 Rechtstexte, deploy_setup.json, deploy.sh",
+      "checks": "interne Links auflösbar; JSON gültig; deploy.sh Syntax ok; keine Buchung",
+      "llm_primary": "nvidia_nim",
+      "llm_fallback_used": false,
+      "llm_calls": 0,
+      "llm_note": "Pipeline-Lauf ohne externe LLM-API-Ausführung; Konfiguration im Log."
+    },
+    {
+      "timestamp": "2026-12-12T12:20:00Z",
+      "event": "AGENT_GATE",
+      "agent": "06_digistore24_launch",
+      "status": "ABGENOMMEN",
+      "output": "output/06_digistore24_package.json + push_to_digistore24.py",
+      "checks": "Name 51 Zeichen, Beschreibung 136 Zeichen; Dry-Run ok; Slot-2 Blockade Exit 2; Apply ohne Keys Exit 3",
+      "llm_primary": "nvidia_nim",
+      "llm_fallback_used": false,
+      "llm_calls": 0,
+      "llm_note": "Pipeline-Lauf ohne externe LLM-API-Ausführung; Konfiguration im Log."
+    },
+    {
+      "timestamp": "2026-12-12T12:20:00Z",
+      "event": "AGENT_GATE",
+      "agent": "07_launch_manager",
+      "status": "ABGENOMMEN",
+      "output": "queue/launch_schedule.json + launch_manager.py + data/pipeline_run_log.json",
+      "checks": "slot_1 ALLOWED_NOW (A1); 24h-Logik; 26/26 Tests grün; Release-Event protokolliert",
+      "llm_primary": "nvidia_nim",
+      "llm_fallback_used": false,
+      "llm_calls": 0,
+      "llm_note": "Pipeline-Lauf ohne externe LLM-API-Ausführung; Konfiguration im Log."
+    },
+    {
+      "timestamp": "2026-12-12T12:20:00Z",
+      "event": "AGENT_GATE",
+      "agent": "08_promo_and_postlaunch",
+      "status": "ENTWURF_ABGENOMMEN",
+      "output": "output/08_promo_and_update_plan.json + output/kampagne_und_updates.md",
+      "checks": "Kanäle/Trigger/Assets vorhanden; v1.1-Artefakte nur post-launch; keine erfundenen Zahlen",
+      "llm_primary": "nvidia_nim",
+      "llm_fallback_used": false,
+      "llm_calls": 0,
+      "llm_note": "Pipeline-Lauf ohne externe LLM-API-Ausführung; Konfiguration im Log."
+    },
+    {
+      "timestamp": "2026-12-12T12:34:47Z",
+      "event": "LAUNCH_PLANNED",
+      "slot": "slot_1",
+      "llm_primary": "nvidia_nim",
+      "llm_fallback_used": false,
+      "llm_note": "Launch-Manager ruft selbst kein LLM; Fallback gilt fuer Agent-Aufrufe."
+    }
+  ]
+}

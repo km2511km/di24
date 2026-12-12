@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "agent": "02_competitor_gap_prebuild",
+    "modus": "INITIAL_BUILD",
+    "reihenfolge": "VOR dem Produkt- und Web-Bau",
+    "regel": "Keine erfundenen Preise; unbekannte Preise sind null und als nicht belegt markiert."
+  },
+  "luecken": [
+    {
+      "chance_id": "A1",
+      "konkurrenz": [
+        {
+          "angebot": "Make/n8n/Zapier-Workflow-Tools",
+          "typ": "Plattform",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S1"
+          ],
+          "schwachstelle": "Editor-Komplexität, viele Knoten/Webhooks, Nutzer brechen ab; Ausführung statt nur Text"
+        },
+        {
+          "angebot": "ChatGPT/Claude-Chat als «Automation»",
+          "typ": "KI-Assistent",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S1"
+          ],
+          "schwachstelle": "Keine Ausführung/Integration, Ausgaben werden kopiert, Kontext vergessen"
+        },
+        {
+          "angebot": "Freie Automation-Guides/Community-Antworten",
+          "typ": "kostenlos",
+          "preis_eur": 0,
+          "belege": [
+            "S2",
+            "S6"
+          ],
+          "schwachstelle": "Kein Entscheidungskriterium, kein Prüfaufwand, keine enge DACH-Auswahl"
+        }
+      ],
+      "luecken": [
+        {
+          "luecke": "Lohnt sich dieser Ablauf? (Frequenz, Struktur, Endpunkt, Prüfaufwand)",
+          "belege": [
+            "S1",
+            "S3"
+          ],
+          "v1_0_beteilung": "Arbeitsblatt mit 5 Fragen und Ampellogik",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Enge Standard-Workflows statt allgemeiner Automation",
+          "belege": [
+            "S1",
+            "S2"
+          ],
+          "v1_0_beteilung": "5 Workflows je mit Eingang, Schritten, Ausnahme, Prüfschritt",
+          "umsetzungsaufwand": "M",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Prüfaufwand/Wartung vor dem Start abschätzen",
+          "belege": [
+            "S3",
+            "S6"
+          ],
+          "v1_0_beteilung": "Rechner mit Minuten pro Ausgabe und Wochenrhythmus",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "DACH-/Deutschkontext und Alltags-Tools",
+          "belege": [
+            "S1",
+            "S6"
+          ],
+          "v1_0_beteilung": "Sprach-/Tool-Auswahl in Deutsch, ohne Englisch-Plattform-Demo",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "mittel"
+        }
+      ],
+      "v1_0_konsequenzen": "Startkit mit Filter, 5 engen Workflows, Aufwand-Rechner und Negativliste; kein allgemeiner Automation-Kurs."
+    },
+    {
+      "chance_id": "A2",
+      "konkurrenz": [
+        {
+          "angebot": "Prompt-Bibliotheken/-Listen",
+          "typ": "Digitales Paket",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S4",
+            "S5"
+          ],
+          "schwachstelle": "Generisch, überladen, schwer findbar, kein Test/Version"
+        },
+        {
+          "angebot": "«Best prompt»-Listen/Blog-Listen",
+          "typ": "Content",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S7"
+          ],
+          "schwachstelle": "Abnehmende Wirkung im echten Kontext, keine Testfälle"
+        },
+        {
+          "angebot": "Kopier-Chat-Prompts im Alltag",
+          "typ": "kostenlos",
+          "preis_eur": 0,
+          "belege": [
+            "S1"
+          ],
+          "schwachstelle": "Keine Integration, kein Prüfaufwand, Kontextverlust"
+        }
+      ],
+      "luecken": [
+        {
+          "luecke": "Testfall pro Prompt, damit «funktioniert bei mir» belegt ist",
+          "belege": [
+            "S4",
+            "S7"
+          ],
+          "v1_0_beteilung": "Testfall + Erwartetes Ergebnis je Prompt",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Versions-/Testlog statt statischer Blöcke",
+          "belege": [
+            "S4",
+            "S7"
+          ],
+          "v1_0_beteilung": "Tabelle Version, Modell, Kontext, Ergebnis, Änderung",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Kleine kuratierte Menge statt großer Kategorieübersicht",
+          "belege": [
+            "S5"
+          ],
+          "v1_0_beteilung": "12 Prompts je mit Anwendung, Ton, Länge, Constraints",
+          "umsetzungsaufwand": "M",
+          "erwarteter_hebel": "mittel"
+        },
+        {
+          "luecke": "Anpassungsanleitung (Ton, Zielgruppe, Länge, Constraints)",
+          "belege": [
+            "S4",
+            "S5"
+          ],
+          "v1_0_beteilung": "One-Pager-Anleitung + 3 Beispiel-Anpassungen",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "mittel"
+        }
+      ],
+      "v1_0_konsequenzen": "Prompt-System mit 12 Tests, Versionslog und Anpassungsanleitung; Bibliothek statt Datenberg."
+    },
+    {
+      "chance_id": "B1",
+      "konkurrenz": [
+        {
+          "angebot": "Produktivitäts-Apps (Notion, Todoist, Trello, Obsidian, TickTick, Microsoft To Do)",
+          "typ": "App",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S8"
+          ],
+          "schwachstelle": "Komplexität/Lernkurve, Feature-Bloat, Preis-/Planänderungen, Sync-/Mobile-Probleme"
+        },
+        {
+          "angebot": "Zeiterfassung/Mikromanagement-Tools (z. B. Time Doctor)",
+          "typ": "App",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S11"
+          ],
+          "schwachstelle": "Aufdringliche Erfassung, Mikromanagement, technische Störungen"
+        },
+        {
+          "angebot": "App-Vergleichs-/Ratgeberartikel",
+          "typ": "Content",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S9",
+            "S10"
+          ],
+          "schwachstelle": "Kein minimales System, keine Abbruchkriterien, kein Wochenreview"
+        },
+        {
+          "angebot": "Dritte App als Lösung",
+          "typ": "Produkt",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S10"
+          ],
+          "schwachstelle": "Bringt neuen Setup-/Koordinationsaufwand, nicht automatisch Klarheit"
+        }
+      ],
+      "luecken": [
+        {
+          "luecke": "Minimale Einrichtung mit Obergrenze (keine vierte App)",
+          "belege": [
+            "S8",
+            "S10"
+          ],
+          "v1_0_beteilung": "20-Minuten-Setup + Entscheidungsregel «Tool kommt nur mit Lücke»",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Wochenreview-Routine (20 Minuten) und Tool-Audit",
+          "belege": [
+            "S10"
+          ],
+          "v1_0_beteilung": "Review-Checkliste + Audit-Tabelle",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Abbruchkriterien statt «nächstes Tool»",
+          "belege": [
+            "S8",
+            "S10"
+          ],
+          "v1_0_beteilung": "3 Abbau-/Umstellungskriterien mit Zeitbudget",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "mittel"
+        },
+        {
+          "luecke": "Deutsche Preis-/Kontexthinweise und Doku ohne Vorwissen",
+          "belege": [
+            "S9",
+            "S11"
+          ],
+          "v1_0_beteilung": "Preis-/Datenschutz-Kurzcheck in Deutsch",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "niedrig"
+        }
+      ],
+      "v1_0_konsequenzen": "Ein System (Eingang, 3 Listen, Wochenreview, Audit) statt einer dritten App; mit Abbruchkriterien."
+    },
+    {
+      "chance_id": "C1",
+      "konkurrenz": [
+        {
+          "angebot": "Freie Ratgeber/Jahrespläne (z. B. Gartenbaupflege)",
+          "typ": "kostenlos",
+          "preis_eur": 0,
+          "belege": [
+            "S13"
+          ],
+          "schwachstelle": "Redaktioneller Vorschlag, kein Protokoll, keine Aufgaben-Vorlage mit 5 Feldern"
+        },
+        {
+          "angebot": "Druckbare Jahres-/Saisons-Checklisten (Etsy)",
+          "typ": "Printable",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S16"
+          ],
+          "schwachstelle": "Sammel-Listen, oft ohne Sicherheitsabgrenzung/Protokoll"
+        },
+        {
+          "angebot": "Herstelleranleitungen/Verträge",
+          "typ": "Dokument",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S13"
+          ],
+          "schwachstelle": "Anlagenspezifisch, aber nicht gesammelt/vergleichbar; keine Jahresübersicht"
+        }
+      ],
+      "luecken": [
+        {
+          "luecke": "Ein kurzer Jahresrundgang statt vieler Listen",
+          "belege": [
+            "S13",
+            "S15"
+          ],
+          "v1_0_beteilung": "1 Plan + 4 saisonale Blätter, Prinzip «wenige klare Aufgaben»",
+          "umsetzungsaufwand": "M",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Sicherheitsabgrenzung (Sichtkontrolle vs. Facharbeit)",
+          "belege": [
+            "S13"
+          ],
+          "v1_0_beteilung": "Sicherheitsseite mit Verweisungen, keine Anleitung für Elektro/Gas/Dach",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Aufgaben-Vorlage mit 5 Feldern (Bereich, Beobachtung, Handlung, Person, Termin)",
+          "belege": [
+            "S13"
+          ],
+          "v1_0_beteilung": "Vorlage + 3 Beispiel-Einträge",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Protokoll/Intervall-Quelle statt erfundener Intervalle",
+          "belege": [
+            "S13",
+            "S14"
+          ],
+          "v1_0_beteilung": "Protokoll mit Quelle/Stand und Feld «Intervall gilt ab»",
+          "umsetzungsaufwand": "M",
+          "erwarteter_hebel": "mittel"
+        }
+      ],
+      "v1_0_konsequenzen": "Jahresplan mit Sicherheitsseite, Aufgaben-Vorlage und Protokoll; keine erfundenen Intervalle."
+    },
+    {
+      "chance_id": "C2",
+      "konkurrenz": [
+        {
+          "angebot": "Kostenlose Excel-Checkliste (MaintMaster)",
+          "typ": "Vorlage",
+          "preis_eur": 0,
+          "belege": [
+            "S12"
+          ],
+          "schwachstelle": "Eine Runde pro Datei, keine Fälligkeit, Historie separat"
+        },
+        {
+          "angebot": "docks-Wartungsplan-Vorlage",
+          "typ": "Vorlage",
+          "preis_eur": 0,
+          "belege": [
+            "S14"
+          ],
+          "schwachstelle": "Schlichter Aufbau, kein neun-Spalten-/Abschlusscode-System"
+        },
+        {
+          "angebot": "KTB-Vorlage/8-Schritte-Leitfaden",
+          "typ": "Vorlage/Content",
+          "preis_eur": 0,
+          "belege": [
+            "S15"
+          ],
+          "schwachstelle": "Allgemein, ersetzt keine anlagenspezifische Ausarbeitung"
+        },
+        {
+          "angebot": "Druckbare Sammel-Checklisten (UpKeep Papers)",
+          "typ": "Printable",
+          "preis_eur": null,
+          "preis_nicht_belegt": true,
+          "belege": [
+            "S16"
+          ],
+          "schwachstelle": "Papier, kein Folgeauftrag/keine Auswertung"
+        }
+      ],
+      "luecken": [
+        {
+          "luecke": "Schritte mit Prüfpunkt, Tätigkeit, Maßnahme, Maßstab (Pass/Fail)",
+          "belege": [
+            "S12"
+          ],
+          "v1_0_beteilung": "Schreiben-Anleitung + 4 Beispielschritte",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Neun Spalten inkl. Messwert, Ergebnis, Maßnahme, Folgeauftrag",
+          "belege": [
+            "S12"
+          ],
+          "v1_0_beteilung": "Vorlage mit neun Spalten und Auswahllisten",
+          "umsetzungsaufwand": "M",
+          "erwarteter_hebel": "hoch"
+        },
+        {
+          "luecke": "Vier Abschlusscodes für Auswertung",
+          "belege": [
+            "S12"
+          ],
+          "v1_0_beteilung": "Abschlussblock mit OK/Abweichung/folgeauftrag/Intervalländerung",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "mittel"
+        },
+        {
+          "luecke": "Verknüpfung Folgevorgang und Beispiel für reale Anlagen",
+          "belege": [
+            "S12",
+            "S14"
+          ],
+          "v1_0_beteilung": "Beispiel + Feld «Folgeauftrag Nr.»",
+          "umsetzungsaufwand": "S",
+          "erwarteter_hebel": "mittel"
+        }
+      ],
+      "v1_0_konsequenzen": "Checklisten-Kit mit Anleitung, neun Spalten, Abschlusscodes und Beispiel; kein Ersatz für CMMS/Freigaben."
+    }
+  ]
+}

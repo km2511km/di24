@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "agent": "06_digistore24_launch",
+    "modus": "INITIAL_BUILD",
+    "produkt_id": "A1",
+    "version": "1.0",
+    "erstellt_am": "2026-12-12",
+    "status": "bereit_zur_pruefung",
+    "live_uebertragung": false,
+    "hosting_status": "NOCH_NICHT_LIVE",
+    "live_urls": {
+      "salespage_url": null,
+      "thankyou_url": null,
+      "impressum_url": null,
+      "datenschutz_url": null,
+      "widerruf_url": null
+    }
+  },
+  "produkt": {
+    "name": "KI-Workflow-Startkit: 5 enge Abläufe für Einsteiger",
+    "kurzbeschreibung": "Entscheidungsfilter, fünf enge Workflows, Aufwand-Rechner und Negativliste für Selbstständige: Automation erst prüfen, dann eng starten.",
+    "preis_eur": 29,
+    "waehrung": "EUR",
+    "produkttyp": "digital",
+    "version": "1.0",
+    "dateien": [
+      "KI-Workflow-Startkit_v1_0.pdf",
+      "produkt_final.md"
+    ],
+    "lieferart": "Download nach Kauf/Upload"
+  },
+  "affiliate": {
+    "provision_prozent": 50,
+    "hinweis": "Provision gemäß Digistore24-Konfiguration; keine Zusatzgarantie"
+  },
+  "genehmigungs_checkliste": [
+    {
+      "punkt": "Produktname ≤ 70 Zeichen",
+      "erledigt": true,
+      "detail": "53 Zeichen"
+    },
+    {
+      "punkt": "Kurzbeschreibung ≤ 300 Zeichen",
+      "erledigt": true,
+      "detail": "163 Zeichen"
+    },
+    {
+      "punkt": "Preis/Währung klar (EUR)",
+      "erledigt": true,
+      "detail": "29 EUR"
+    },
+    {
+      "punkt": "Produkttyp digital",
+      "erledigt": true,
+      "detail": "PDF + Markdown"
+    },
+    {
+      "punkt": "Rechtstexte vorhanden (Impressum/Datenschutz/Widerruf)",
+      "erledigt": true,
+      "detail": "platzhalterfrei, Anbieterdaten eingesetzt (Gertraud Kuß, 15518 Briesen)"
+    },
+    {
+      "punkt": "Keine Heil-/Einkommens-/Erfolgsversprechen",
+      "erledigt": true,
+      "detail": "explizit in Produkt und Landingpage benannt"
+    },
+    {
+      "punkt": "24h-Freigabe geprüft (launch_schedule.json)",
+      "erledigt": true,
+      "detail": "slot_1 ALLOWED_NOW, kein Upload"
+    },
+    {
+      "punkt": "DRY_RUN vor Live-Upload",
+      "erledigt": true,
+      "detail": "push_to_digistore24.py startet dry"
+    },
+    {
+      "punkt": "Domain/Hosting nicht ohne Freigabe gebucht",
+      "erledigt": true,
+      "detail": "deploy_setup.json: keine Buchung"
+    }
+  ],
+  "offene_punkte": [
+    "Live-URLs/Domain noch nicht vergeben (Vercel-URL liefert 404 DEPLOYMENT_NOT_FOUND)",
+    "Digistore24-Konto/API-Konfiguration fehlt (DIGISTORE24_API_KEY/-URL nicht gesetzt)",
+    "Produkt-ID/Checkout-URL entsteht erst mit dem Entwurfs-Push; Button weiter auf #preis"
+  ]
+}

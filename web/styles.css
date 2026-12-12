@@ -1,0 +1,36 @@
+.wrap { width: min(1080px, 92vw); margin: 0 auto; }
+.narrow { max-width: 820px; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: #16202b; background: #fbfaf7; }
+a { color: #0b5c8a; }
+a:focus-visible { outline: 3px solid #0b5c8a; outline-offset: 2px; }
+.bar { background: #16202b; color: #f4f1ea; }
+.bar-inner { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 14px 0; }
+.brand { color: #fff; font-weight: 700; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 14px; }
+nav a { color: #dbe6ec; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+main { padding: 0 0 40px; }
+.section { padding: 44px 0; }
+.section.alt { background: #f1ede4; }
+.hero { background: #16202b; color: #f4f1ea; padding: 64px 0; }
+.hero h1 { font-size: clamp(28px, 4vw, 44px); line-height: 1.15; max-width: 20ch; }
+.kicker { text-transform: uppercase; letter-spacing: 0.08em; font-size: 13px; color: #b9ccd6; }
+.lead { font-size: 19px; max-width: 65ch; }
+.hint { color: #4b5560; font-size: 14px; }
+.hero .hint { color: #b9ccd6; }
+.btn { display: inline-block; background: #e2a13b; color: #16202b; padding: 12px 18px; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.btn.ghost { background: transparent; color: #f4f1ea; border: 1px solid #b9ccd6; }
+.grid.three { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+article { background: #fff; padding: 18px; border-radius: 10px; }
+.modules, .steps { padding-left: 22px; }
+.modules li, .steps li { margin: 8px 0; }
+.formula { background: #fff; padding: 18px; border-radius: 10px; display: flex; flex-direction: column; gap: 6px; margin-top: 18px; }
+.formula .example { color: #4b5560; }
+.ticks { padding-left: 20px; }
+.price { font-size: 30px; font-weight: 700; margin: 0 0 6px; }
+.price span { font-size: 15px; font-weight: 400; color: #4b5560; }
+.sources li { margin: 6px 0; }
+footer .footer-inner { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; padding: 18px 0; font-size: 14px; }
+footer a { color: #dbe6ec; }
+@media (min-width: 700px) { .hero { padding: 84px 0; } .section { padding: 64px 0; } }

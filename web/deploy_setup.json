@@ -1,0 +1,59 @@
+{
+  "modus": "vorbereitung",
+  "status": "keine_kostenpflichtige_buchung",
+  "domains": [
+    {
+      "vorschlag": "ki-workflow-startkit.de",
+      "hinweis": "primär, nicht gebucht"
+    },
+    {
+      "vorschlag": "ki-workflow-kit.de",
+      "hinweis": "Alternativ, nicht gebucht"
+    },
+    {
+      "vorschlag": "workflow-startkit.de",
+      "hinweis": "Alternativ, nicht gebucht"
+    },
+    {
+      "vorschlag": "ki-ablauf-kit.de",
+      "hinweis": "Alternativ, nicht gebucht"
+    },
+    {
+      "vorschlag": "startkit-ai-workflows.de",
+      "hinweis": "Längere Alternative, nicht gebucht"
+    }
+  ],
+  "hosting": {
+    "typ": "Statische Website (HTML/CSS)",
+    "anforderungen": [
+      "HTTPS",
+      "öffentlich erreichbar",
+      "Rechtstexte verlinkt"
+    ],
+    "hinweis": "Anbieter/Vertrag erst nach Freigabe"
+  },
+  "dns": [
+    {
+      "ziel": "apex",
+      "typ": "A/ALIAS",
+      "wert": "Hosting-Provider",
+      "hinweis": "nach Vertrag festlegen"
+    },
+    {
+      "ziel": "www",
+      "typ": "CNAME",
+      "wert": "apex/ziel",
+      "hinweis": "nach Vertrag festlegen"
+    }
+  ],
+  "ssl": {
+    "art": "Let's Encrypt oder Hosting-Standard",
+    "hinweis": "Aktivierung nach Deploy"
+  },
+  "freigaben": [
+    "Domain-Buchung (kostenpflichtig)",
+    "Hosting-Vertrag (kostenpflichtig)",
+    "Digistore24-Upload/Produktlive"
+  ],
+  "regel": "Ohne explizite Freigabe werden keine Domains, Verträge oder Live-Schaltungen ausgeführt."
+}

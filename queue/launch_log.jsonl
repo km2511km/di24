@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-12T12:19:16Z", "event": "RELEASE", "slot": "slot_1", "llm_primary": "nvidia_nim", "llm_fallback_used": false, "llm_note": "Launch-Manager ruft selbst kein LLM; Fallback gilt fuer Agent-Aufrufe.", "ready": true, "grund": "Kein Upload vorhanden — Slot frei."}
+{"timestamp": "2026-12-12T12:34:47Z", "event": "LAUNCH_PLANNED", "slot": "slot_1", "llm_primary": "nvidia_nim", "llm_fallback_used": false, "llm_note": "Launch-Manager ruft selbst kein LLM; Fallback gilt fuer Agent-Aufrufe."}

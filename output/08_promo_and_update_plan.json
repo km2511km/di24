@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "agent": "08_promo_and_postlaunch",
+    "modus": "INITIAL_BUILD",
+    "launch_slot": "slot_1",
+    "opportunity_id": "A1",
+    "preis_eur": 29,
+    "dry_run": true,
+    "regel": "Keine erfundenen Fristen, keine gefälschten Bewertungen, keine Heil-/Einkommensversprechen."
+  },
+  "kanaele": [
+    {
+      "kanal": "Kurzvideos/Reels/Shorts",
+      "rolle": "Auffallen, Problem nennen, Mikroschritt zeigen"
+    },
+    {
+      "kanal": "Pinterest/Such-Pins",
+      "rolle": "Nachfrage für Checklisten/Guides festhalten"
+    },
+    {
+      "kanal": "Fach-/Community-Posts",
+      "rolle": "Diskussion mit echten Fragen, kein Werbespam"
+    },
+    {
+      "kanal": "SEO/Blog-Teaser",
+      "rolle": "Fundstellen und Methodik erklären"
+    },
+    {
+      "kanal": "E-Mail-Funnel",
+      "rolle": "Value vor Angebot, dann klare Option"
+    },
+    {
+      "kanal": "Digistore24-Affiliates",
+      "rolle": "Beschreibung/Belege nutzen, Provision klar kommunizieren"
+    }
+  ],
+  "trigger_sequence": [
+    {
+      "tag": 0,
+      "kanal": "Kurzvideo",
+      "trigger": "Defizit/Status-quo",
+      "hook": "Wenn jede Anfrage manuell antwortet, kostet das mehr als du denkst.",
+      "cta": "Filter-Blatt ansehen"
+    },
+    {
+      "tag": 0,
+      "kanal": "Community-Post",
+      "trigger": "Sympathie/Autonomie",
+      "hook": "Weniger Tool, mehr Ablauf - was ist bei dir der größte manuelle Schritt?",
+      "cta": "Frage stellen, kein Verkauf"
+    },
+    {
+      "tag": 1,
+      "kanal": "Blog/SEO",
+      "trigger": "Autorität",
+      "hook": "Entscheidungsfilter: 5 Fragen vor dem ersten Automation",
+      "cta": "Kostenloses Ein-Blatt"
+    },
+    {
+      "tag": 2,
+      "kanal": "E-Mail",
+      "trigger": "Reziprozität",
+      "hook": "Das Ein-Blatt-Vorlage und der Rechner",
+      "cta": "Mehr lesen"
+    },
+    {
+      "tag": 3,
+      "kanal": "Kurzvideo",
+      "trigger": "Kontrast",
+      "hook": "Copy-Paste-Cluster vs. ein Ablauf mit Prüfpunkt",
+      "cta": "Startkit ansehen"
+    },
+    {
+      "tag": 4,
+      "kanal": "Pinterest",
+      "trigger": "Planung",
+      "hook": "Jahres- und Wochenübersicht statt völliger Chaos-Listen",
+      "cta": "Vorladen"
+    },
+    {
+      "tag": 5,
+      "kanal": "E-Mail",
+      "trigger": "Einwandbehandlung",
+      "hook": "Prüf- und Wartungsaufwand ehrlich rechnen",
+      "cta": "Startkit ansehen"
+    },
+    {
+      "tag": 6,
+      "kanal": "Affiliate",
+      "trigger": "Klarheit/Autorität",
+      "hook": "Für wen es passt und für die nicht",
+      "cta": "Link/Code"
+    },
+    {
+      "tag": 7,
+      "kanal": "Social",
+      "trigger": "Konsistenz",
+      "hook": "Ergebnis aus dem Pilot: was wurde angepasst und warum",
+      "cta": "Feedback"
+    }
+  ],
+  "assets": {
+    "social_posts": [
+      {
+        "kanal": "LinkedIn/Mastodon",
+        "text": "Automatisierung ist selten das Problem - oft der Prüfaufwand. Bevor du baust: 5 Fragen (Frequenz, Struktur, Endpunkt, Prüfzeit, Ausnahmen). Wenn die Prüfung mehr kostet als sie spart, nicht automatisieren. Das Startkit enthält diesen Filter und 5 enge Workflows."
+      },
+      {
+        "kanal": "Instagram/YouTube-Shorts",
+        "text": "Hook: „Dein Tool ist nicht zu langsam - dein Ablauf ist zu breit.“ Dann: ein Ablauf, ein Prüfpunkt, ein Freigabeschritt. CTA: Filter-Blatt (kostenlos) oder Startkit (29 EUR)."
+      },
+      {
+        "kanal": "Facebook/Community",
+        "text": "Frage an Selbstständige: Wo verlierst du die meiste Zeit - Anfragen, Dokumente oder Nachfassen? Ich sammle Fälle; daraus bauen die Workflows. Kein Link-Pflicht-Post, echte Antworten gern."
+      }
+    ],
+    "video_scripts": [
+      {
+        "titel": "Prüfen statt bauen",
+        "länge": "35–45 Sek.",
+        "szene": "Person vor Bildschirm, viele Tabs. Cut auf ein Blatt mit 5 Fragen. Text: „Erst prüfen, dann automatisieren.“ CTA: kostenloses Blatt."
+      },
+      {
+        "titel": "Der Aufwand, den man vergibt",
+        "länge": "45–60 Sek.",
+        "szene": "Rechner zeigen: gespart − geprüft − gewartet = Netto. Text: „Wenn die Zahl negativ ist, ist das ein Ergebnis.“ CTA: Startkit."
+      }
+    ],
+    "email_series": [
+      {
+        "nr": 1,
+        "betreff": "Der 5-Fragen-Filter vor dem ersten Automatismus",
+        "body": "Kurz: Frequenz, Struktur, Endpunkt, Prüfaufwand, Ausnahmen. Wenn Prüfung > halber Bearbeitungsaufwand, nicht automatisieren. Anhänge: Ein-Blatt."
+      },
+      {
+        "nr": 2,
+        "betreff": "Warum dein Pilot mehr Arbeit macht als er spart",
+        "body": "Prüf- und Wartungszeit einrechnen. Beispielrechnung. Entscheidungsregel: weiter, anpassen oder einstellen."
+      },
+      {
+        "nr": 3,
+        "betreff": "KI-Workflow-Startkit: was drin ist (29 EUR)",
+        "body": "7 Module, 5 Workflows, Rechner, Negativliste, Quellen. Für Einsteiger ohne IT-Person. Keine Versprechen; Freigabe bleibt menschlich. Link."
+      }
+    ],
+    "affiliate_texts": [
+      {
+        "ziel": "Für Einsteiger ohne IT-Person",
+        "text": "Du willst Automation, weißt aber nicht, ob es sich lohnt? Das Startkit beginnt mit einem Filter und fünf engen Workflows - inklusive Aufwandrechner. 29 EUR, digital."
+      },
+      {
+        "ziel": "Für kleine Teams mit wiederkehrender Korrespondenz",
+        "text": "Fünf enge Abläufe, ein Prüfpunkt pro Schritt, klare Negativliste. Weniger improvisieren, mehr kontrollieren. 29 EUR."
+      }
+    ]
+  },
+  "post_launch": {
+    "signals_file": "data/08_postlaunch_signals.json",
+    "impact_score": {
+      "umsatz_conversion": 0.5,
+      "häufigkeit": 0.3,
+      "aufwand_invertiert": 0.2
+    },
+    "kpis": [
+      "Conversion-Rate",
+      "Abbruchrate/Checkout-Verluste",
+      "Support-Anfragen",
+      "Rückmeldungen",
+      "Upgrade-/Neukundenverhalten"
+    ],
+    "artifacts": [
+      "08_postlaunch_signals.json",
+      "v1_1_update_spec.json",
+      "v1_1_changelog_und_patches.md"
+    ],
+    "regel": "Vorher-/Nachher-Werte nur mit tatsächlich erhobenen Baseline; keine erfundenen Zahlen."
+  }
+}

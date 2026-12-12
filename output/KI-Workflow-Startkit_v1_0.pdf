@@ -1,0 +1,343 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 100 0 R /F2 101 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3417 >>
+stream
+BT /F2 18.0 Tf 14 783.89 Td (KI-Workflow-Startkit) Tj ET
+BT /F2 14.0 Tf 14 751.89 Td (5 enge Abläufe für Einsteiger - Selbstständige und Kleinstbetriebe \(DACH\)) Tj ET
+BT /F1 9.5 Tf 14 727.89 Td (Version 1.0 · Stand: 12.12.2026 · Digitales Produkt \(PDF + Markdown\)) Tj ET
+BT /F2 11.5 Tf 14 697.39 Td (Für wen dieses Startkit gedacht ist) Tj ET
+BT /F1 9.5 Tf 14 676.39 Td (Du erledigst viel selbst: Anfragen, Dokumente, Nachfassen, Berichte. Du hast keine IT-Abteilung) Tj ET
+BT /F1 9.5 Tf 14 659.89 Td (und willst keine zweite Software, die du erst wochenlang einpflegen musst. Dieses Startkit hilft,) Tj ET
+BT /F1 9.5 Tf 14 643.39 Td (einen Ablauf bewusst zu wählen, eng zu halten und nach 60 Minuten zu testen - mit Prüfschritt) Tj ET
+BT /F1 9.5 Tf 14 626.89 Td (und Aufwandsschätzung. Es ist kein Automation-Kurs und kein Versprechen, dass jede Aufgabe) Tj ET
+BT /F1 9.5 Tf 14 610.39 Td (automatisiert werden kann.) Tj ET
+BT /F2 11.5 Tf 14 579.89 Td (Was du bekommst) Tj ET
+BT /F1 9.5 Tf 14 558.89 Td (? Ein Entscheidungsfilter \(5 Fragen, Ampel\), bevor du etwas baust.) Tj ET
+BT /F1 9.5 Tf 14 542.39 Td (? Fünf enge Workflows: Anfrage-Aufnahme, Dokumente/Rechnungen sortieren, FAQ-Entwürfe,) Tj ET
+BT /F1 9.5 Tf 14 525.89 Td (Follow-ups, Wochenbericht.) Tj ET
+BT /F1 9.5 Tf 14 509.39 Td (? Eine Setup-Checkliste für 60 Minuten.) Tj ET
+BT /F1 9.5 Tf 14 492.89 Td (? Einen Aufwand-Rechner, der Netto-Zeit statt Wunschzeit zeigt.) Tj ET
+BT /F1 9.5 Tf 14 476.39 Td (? Eine "Nicht automatisieren"-Liste und Sicherheits-/Qualitätsregeln.) Tj ET
+BT /F1 9.5 Tf 14 459.89 Td (? Quellen mit Fundstellen, auf denen die abgeleiteten Lücken beruhen.) Tj ET
+BT /F2 11.5 Tf 14 429.39 Td (Wie du vorgehst \(60 Minuten\)) Tj ET
+BT /F1 9.5 Tf 14 408.39 Td (1. Fülle den Entscheidungsfilter für einen konkreten Ablauf aus \(ca. 10 Minuten\).) Tj ET
+BT /F1 9.5 Tf 14 391.89 Td (2. Wähle genau einen Workflow für einen Pilot \(ca. 15 Minuten\).) Tj ET
+BT /F1 9.5 Tf 14 375.39 Td (3. Schreibe die Schritte und einen Prüfpunkt \(ca. 20 Minuten\).) Tj ET
+BT /F1 9.5 Tf 14 358.89 Td (4. Teste mit 3 echten, aber anonymisierten Fällen \(ca. 10 Minuten\).) Tj ET
+BT /F1 9.5 Tf 14 342.39 Td (5. Entscheide: weiter, anpassen oder einstellen \(ca. 5 Minuten\).) Tj ET
+BT /F1 9.5 Tf 14 319.89 Td (Wenn der Pilot mehr Prüf- und Wartungszeit kostet als er spart, stell ihn ein. Das ist ein) Tj ET
+BT /F1 9.5 Tf 14 303.39 Td (Ergebnis, kein Versagen.) Tj ET
+BT /F1 9.5 Tf 14 280.89 Td (---) Tj ET
+BT /F2 14.0 Tf 14 248.39 Td (Modul 1 - Entscheidungsfilter: Lohnt sich dieser Ablauf?) Tj ET
+BT /F1 9.5 Tf 14 224.39 Td (**Ziel:** Zeit vor dem Aufbau schützen. Viele Automatisierungen scheitern nicht an der Technik,) Tj ET
+BT /F1 9.5 Tf 14 207.89 Td (sondern daran, dass der Prüfaufwand den Nutzen übersteigt.) Tj ET
+BT /F1 9.5 Tf 14 185.39 Td (**Die fünf Fragen**) Tj ET
+BT /F1 9.5 Tf 14 162.89 Td (1. **Frequenz:** Wie oft tritt der Ablauf auf? Unter zweimal pro Woche ist meist kein Aufwand) Tj ET
+BT /F1 9.5 Tf 14 146.39 Td (zu rechtfertigen.) Tj ET
+BT /F1 9.5 Tf 14 129.89 Td (2. **Struktur:** Kannst du den Ablauf in etwa sieben Schritten beschreiben? Wenn nein, ist er) Tj ET
+BT /F1 9.5 Tf 14 113.39 Td (noch nicht automatisierbar - erst vereinfachen.) Tj ET
+BT /F1 9.5 Tf 14 96.89 Td (3. **Endpunkt:** Wissen wir, wann die Aufgabe fertig ist \(Antwort raus, Datei sortiert,) Tj ET
+BT /F1 9.5 Tf 14 80.39 Td (Termin im Kalender\)?) Tj ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 100 0 R /F2 101 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3801 >>
+stream
+BT /F1 9.5 Tf 14 791.89 Td (4. **Prüfaufwand:** Wie viele Minuten brauchst du pro Ausgabe zur Kontrolle? Liegt das über) Tj ET
+BT /F1 9.5 Tf 14 775.39 Td (etwa der Hälfte der ursprünglichen Bearbeitungszeit, ist der Netto-Effekt oft negativ.) Tj ET
+BT /F1 9.5 Tf 14 758.89 Td (5. **Ausnahmen:** Welche Fälle passen nicht in den Regelablauf, und wer entscheidet?) Tj ET
+BT /F1 9.5 Tf 14 736.39 Td (**Ampel**) Tj ET
+BT /F1 9.5 Tf 14 713.89 Td (? 4-5 "ja" ? Pilot mit einem engen Ablauf.) Tj ET
+BT /F1 9.5 Tf 14 697.39 Td (? 3 "ja" ? kleiner Test mit klaren Abbruchkriterien.) Tj ET
+BT /F1 9.5 Tf 14 680.89 Td (? 2 oder weniger "ja" ? nicht automatisieren; erst den Ablauf vereinfachen.) Tj ET
+BT /F1 9.5 Tf 14 658.39 Td (**Beispiel ausgefüllt:** Anfragen per E-Mail: 12 pro Woche, 6 Schritte, Endpunkt ist ein) Tj ET
+BT /F1 9.5 Tf 14 641.89 Td (freigegebener Entwurf, Prüfung ca. 4 Minuten, Ausnahmen sind Vertragsfragen. Ergebnis: Pilot.) Tj ET
+BT /F1 9.5 Tf 14 619.39 Td (**Prüfpunkt:** Du kannst den Ablauf ohne dieses Dokument in sieben Schritten erläutern.) Tj ET
+BT /F1 9.5 Tf 14 602.89 Td (**Typischer Fehler:** "irgendwie automatisieren" beginnen, bevor der Endpunkt klar ist.) Tj ET
+BT /F1 9.5 Tf 14 586.39 Td (**Lösung für die dokumentierte Kritik:** Komplexitäts- und Abbruchproblematik \(S1, S3\).) Tj ET
+BT /F1 9.5 Tf 14 563.89 Td (---) Tj ET
+BT /F2 14.0 Tf 14 531.39 Td (Modul 2 - Workflow 1: Anfrage-Aufnahme) Tj ET
+BT /F1 9.5 Tf 14 507.39 Td (**Ziel:** Wiederkehrende Erstkontakte standardisieren, ohne dass ein Mensch die letzte Prüfung) Tj ET
+BT /F1 9.5 Tf 14 490.89 Td (verliert.) Tj ET
+BT /F1 9.5 Tf 14 468.39 Td (**Schritte**) Tj ET
+BT /F1 9.5 Tf 14 445.89 Td (1. **Eingang:** Eine zentrale Adresse oder ein Formular, nicht fünf Wege.) Tj ET
+BT /F1 9.5 Tf 14 429.39 Td (2. **Vorbeschreibung:** Anliegen, Kunde/Projekt, gewünschtes Ergebnis, Zeitdruck - kurz halten.) Tj ET
+BT /F1 9.5 Tf 14 412.89 Td (3. **Entwurf:** Ein Vorlagen-Entwurf mit klaren Angaben; keine Preise, Lieferzeiten oder) Tj ET
+BT /F1 9.5 Tf 14 396.39 Td (Zusagen erfinden. Fehlende Informationen werden als Rückfrage markiert.) Tj ET
+BT /F1 9.5 Tf 14 379.89 Td (4. **Prüfung \(5 Punkte\):** Anliegen korrekt? Zahlen/Termine geprüft? Ton passend? Rechtliche) Tj ET
+BT /F1 9.5 Tf 14 363.39 Td (Hinweise \(AGB/Impressum\) vorhanden? Nichts Vertrauliches unzulässig weitergegeben?) Tj ET
+BT /F1 9.5 Tf 14 346.89 Td (5. **Freigabe:** Du entscheidest und sendest. Kein automatisches Senden an Kunden.) Tj ET
+BT /F1 9.5 Tf 14 330.39 Td (6. **Tracking:** Status \(neu, entworfen, freigegeben, gesendet\) und offene Rückfragen.) Tj ET
+BT /F1 9.5 Tf 14 307.89 Td (**Beispiel:** Anfrage "Sicherung für 50 m², Oktober". Der Entwurf fragt nach Nutzung, Budgetrahmen) Tj ET
+BT /F1 9.5 Tf 14 291.39 Td (und gewünschtem Termin, statt eine Preiszone zu erfinden.) Tj ET
+BT /F1 9.5 Tf 14 268.89 Td (**Prüfpunkt:** Jede gesendete Antwort hat einen Menschenfreigabe-Verfmerk.) Tj ET
+BT /F1 9.5 Tf 14 252.39 Td (**Typischer Fehler:** Der Entwurf wird direkt versendet, weil das schneller wirkt.) Tj ET
+BT /F1 9.5 Tf 14 235.89 Td (**Lösung für die dokumentierte Kritik:** Prüfaufwand und Review-Bedarf \(S3\), Wartung als) Tj ET
+BT /F1 9.5 Tf 14 219.39 Td (Zusatzaufgabe \(S6\).) Tj ET
+BT /F1 9.5 Tf 14 196.89 Td (---) Tj ET
+BT /F2 14.0 Tf 14 164.39 Td (Modul 3 - Workflow 2: Dokumente und Rechnungen sortieren) Tj ET
+BT /F1 9.5 Tf 14 140.39 Td (**Ziel:** Weniger Tipp- und Suchezeit bei klaren Kategorien - inklusive Regel für Unsicheres.) Tj ET
+BT /F1 9.5 Tf 14 117.89 Td (**Kategorien \(Beispiel\):** Rechnung, Quittung, Vertrag, Korrespondenz, Sonstiges, Prüfen.) Tj ET
+BT /F1 9.5 Tf 14 95.39 Td (**Schritte**) Tj ET
+BT /F1 9.5 Tf 14 72.89 Td (1. **Eingang:** Dateien an einem Ort, klare Benennung \(Datum, Art, Projekt\).) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 100 0 R /F2 101 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3589 >>
+stream
+BT /F1 9.5 Tf 14 791.89 Td (2. **Erkennung:** Vorschlag für Kategorie; bei Unsicherheit keine geratene Zuordnung,) Tj ET
+BT /F1 9.5 Tf 14 775.39 Td (sondern "Prüfen".) Tj ET
+BT /F1 9.5 Tf 14 758.89 Td (3. **Zustand:** Ordner/Label gemäß Kategorie; Vertraulichkeit bleibt erhalten.) Tj ET
+BT /F1 9.5 Tf 14 742.39 Td (4. **Stichprobe:** Ein kleinen Prozentsatz \(z. B. 10 %\) nachprüfen; bei Fehlern Regel anpassen.) Tj ET
+BT /F1 9.5 Tf 14 725.89 Td (5. **Protokoll:** Datum, Anzahl, korrigierte Fälle, geänderte Regel.) Tj ET
+BT /F1 9.5 Tf 14 703.39 Td (**Beispiel:** Rechnung mit Steuerbetrag ? "Rechnung"; Quittung ohne Rechnungsnummer ?) Tj ET
+BT /F1 9.5 Tf 14 686.89 Td ("Quittung"; unklarer Vertrag ? "Prüfen" mit Notiz.) Tj ET
+BT /F1 9.5 Tf 14 664.39 Td (**Prüfpunkt:** Jedes Dokument hat genau einen festen Ort; unklare Fälle sichtbar, nicht versteckt.) Tj ET
+BT /F1 9.5 Tf 14 647.89 Td (**Typischer Fehler:** "Sonstiges" als Fußnote, damit die Kategorie voller aussieht.) Tj ET
+BT /F1 9.5 Tf 14 631.39 Td (**Lösung für die dokumentierte Kritik:** Inkonsistenz und manuelle Formulierungsvoraussetzung) Tj ET
+BT /F1 9.5 Tf 14 614.89 Td (\(S2\), Prüfaufwand \(S3\).) Tj ET
+BT /F1 9.5 Tf 14 592.39 Td (---) Tj ET
+BT /F2 14.0 Tf 14 559.89 Td (Modul 4 - Workflow 3: FAQ- und Antwort-Entwürfe) Tj ET
+BT /F1 9.5 Tf 14 535.89 Td (**Ziel:** Schnellere, konsistente Entwürfe mit menschlicher Stimme und ohne erfundene Fakten.) Tj ET
+BT /F1 9.5 Tf 14 513.39 Td (**Rahmen festlegen**) Tj ET
+BT /F1 9.5 Tf 14 490.89 Td (? Ton: Sie-Form, kurze Sätze, keine Floskeln.) Tj ET
+BT /F1 9.5 Tf 14 474.39 Td (? Länge: 3-5 Sätze für Standardfragen.) Tj ET
+BT /F1 9.5 Tf 14 457.89 Td (? Inhalt: nur belegte Angaben; fehlt etwas, wird nachgefragt.) Tj ET
+BT /F1 9.5 Tf 14 441.39 Td (? Was nicht: Preise, Rabatte, Liefertermine und Zusagen nur, wenn sie geprüft vorliegen.) Tj ET
+BT /F1 9.5 Tf 14 418.89 Td (**Entwurfsregel**) Tj ET
+BT /F1 9.5 Tf 14 396.39 Td ("Antworte auf Deutsch im Sie-Form, maximal vier Sätze, nur mit den beigefügten Informationen.) Tj ET
+BT /F1 9.5 Tf 14 379.89 Td (Wenn eine Angabe fehlt, stelle eine präzise Rückfrage. Erfinde keine Preise, Termine oder) Tj ET
+BT /F1 9.5 Tf 14 363.39 Td (Garantien.") Tj ET
+BT /F1 9.5 Tf 14 340.89 Td (**Beispiel:** Frage "Was kostet eine Sicherung?" ? Der Entwurf fragt nach Nutzungsumfang und) Tj ET
+BT /F1 9.5 Tf 14 324.39 Td (Ziel und nennt keine Zahl, bis ein geprüfter Preis vorliegt.) Tj ET
+BT /F1 9.5 Tf 14 301.89 Td (**Prüfpunkt:** Jede Aussage ist entweder belegt oder als offene Frage formuliert.) Tj ET
+BT /F1 9.5 Tf 14 285.39 Td (**Typischer Fehler:** Der Entwurf klingt sicher, obwohl er nichts belegt.) Tj ET
+BT /F1 9.5 Tf 14 268.89 Td (**Lösung für die dokumentierte Kritik:** Kontext-Mismatch und fehlende Test-/Versionslogik \(S4\),) Tj ET
+BT /F1 9.5 Tf 14 252.39 Td (generische Bibliotheken \(S5\).) Tj ET
+BT /F1 9.5 Tf 14 229.89 Td (---) Tj ET
+BT /F2 14.0 Tf 14 197.39 Td (Modul 5 - Workflow 4: Follow-ups und Erinnerungen) Tj ET
+BT /F1 9.5 Tf 14 173.39 Td (**Ziel:** Verpasste Nachfassen reduzieren, ohne zu stören.) Tj ET
+BT /F1 9.5 Tf 14 150.89 Td (**Schritte**) Tj ET
+BT /F1 9.5 Tf 14 128.39 Td (1. **Timing:** Erstes Nachfassen nach 3 Werktagen, zweites nach weiteren 7 Tagen.) Tj ET
+BT /F1 9.5 Tf 14 111.89 Td (2. **Inhalt:** Kurz, bezieht sich auf den konkreten Sachverhalt, bietet einen nächsten Schritt.) Tj ET
+BT /F1 9.5 Tf 14 95.39 Td (3. **Stop-Regel:** Nach zwei Nachfassen ohne Reaktion kein drittes allgemeines Follow-up;) Tj ET
+BT /F1 9.5 Tf 14 78.89 Td (dann Anruf, Alternativkanal oder Datei schließen.) Tj ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 100 0 R /F2 101 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3424 >>
+stream
+BT /F1 9.5 Tf 14 791.89 Td (4. **Protokoll:** Datum, Kanal, Ergebnis, nächster Schritt.) Tj ET
+BT /F1 9.5 Tf 14 769.39 Td (**Formulierungsbeispiel:** "Ich wollte nachfragen, ob Ihre Anfrage noch offen ist. Wenn der) Tj ET
+BT /F1 9.5 Tf 14 752.89 Td (Zeitplan gerade nicht passt, sagen Sie es mir kurz - ich lege den Punkt fest oder schließe ihn.") Tj ET
+BT /F1 9.5 Tf 14 730.39 Td (**Prüfpunkt:** Kein Kontakt ohne Bezug zum Vorgang; keine drei Blindnachrichten hintereinander.) Tj ET
+BT /F1 9.5 Tf 14 713.89 Td (**Typischer Fehler:** Automatische Erinnerungen ohne Inhalt und ohne Abbruch.) Tj ET
+BT /F1 9.5 Tf 14 697.39 Td (**Lösung für die dokumentierte Kritik:** Aufwand/Wartung \(S6\), Inkonsistenz \(S2\).) Tj ET
+BT /F1 9.5 Tf 14 674.89 Td (---) Tj ET
+BT /F2 14.0 Tf 14 642.39 Td (Modul 6 - Workflow 5: Wochenbericht und Aufwand-Rechner) Tj ET
+BT /F1 9.5 Tf 14 618.39 Td (**Ziel:** Den Netto-Effekt sichtbar machen, nicht den Wunsch.) Tj ET
+BT /F1 9.5 Tf 14 595.89 Td (**Formel**) Tj ET
+BT /F1 9.5 Tf 14 573.39 Td (Netto-Minuten = gesparte Bearbeitungsminuten ? Prüfminuten ? Wartungs-/Einrichtungsminuten) Tj ET
+BT /F1 9.5 Tf 14 556.89 Td (\(verteilt auf die Nutzung\).) Tj ET
+BT /F1 9.5 Tf 14 534.39 Td (**Beispiel \(fiktiver, klar als Beispiel gekennzeichneter Fall\):** 12 Anfragen pro Woche,) Tj ET
+BT /F1 9.5 Tf 14 517.89 Td (20 Minuten gespart je Fall = 240 Minuten; Prüfung 4 Minuten je Fall = 48 Minuten; Wartung) Tj ET
+BT /F1 9.5 Tf 14 501.39 Td (20 Minuten pro Woche. Netto: 172 Minuten.) Tj ET
+BT /F1 9.5 Tf 14 478.89 Td (**Entscheidungsregel**) Tj ET
+BT /F1 9.5 Tf 14 456.39 Td (? Netto ? 60 Minuten pro Woche über 4 Wochen ? weiter.) Tj ET
+BT /F1 9.5 Tf 14 439.89 Td (? Netto zwischen 0 und 60 ? anpassen \(weniger Ausgaben, kürzere Prüfung\).) Tj ET
+BT /F1 9.5 Tf 14 423.39 Td (? Netto < 0 ? einstellen oder Ablauf neu entwerfen.) Tj ET
+BT /F1 9.5 Tf 14 400.89 Td (**Wochenbericht-Vorlage \(5 Felder\):** Ablauf, bearbeitete Fälle, gesparte/minütliche Zeit,) Tj ET
+BT /F1 9.5 Tf 14 384.39 Td (Prüf- und Wartungszeit, Entscheidung.) Tj ET
+BT /F1 9.5 Tf 14 361.89 Td (**Prüfpunkt:** Die Zahlen sind nachvollziehbar und nicht geschätzt, um ein Ergebnis zu erzwingen.) Tj ET
+BT /F1 9.5 Tf 14 345.39 Td (**Lösung für die dokumentierte Kritik:** Prüfaufwand \(S3\), Wartung \(S6\).) Tj ET
+BT /F1 9.5 Tf 14 322.89 Td (---) Tj ET
+BT /F2 14.0 Tf 14 290.39 Td (Modul 7 - Setup in 60 Minuten, Negativliste und Sicherheit) Tj ET
+BT /F1 9.5 Tf 14 266.39 Td (**Setup-Checkliste**) Tj ET
+BT /F1 9.5 Tf 14 243.89 Td (? [ ] Entscheidungsfilter ausgefüllt, ein Ablauf gewählt.) Tj ET
+BT /F1 9.5 Tf 14 227.39 Td (? [ ] Eingangsort und eine Ausgabe definiert.) Tj ET
+BT /F1 9.5 Tf 14 210.89 Td (? [ ] Schritte und ein Prüfpunkt notiert.) Tj ET
+BT /F1 9.5 Tf 14 194.39 Td (? [ ] Drei Testfälle festgelegt \(einfach, ungewöhnlich, unklar\).) Tj ET
+BT /F1 9.5 Tf 14 177.89 Td (? [ ] Freigaberegel und Vertraulichkeitsregel geprüft.) Tj ET
+BT /F1 9.5 Tf 14 161.39 Td (? [ ] Export/Backup und Zugriffe eingerichtet.) Tj ET
+BT /F1 9.5 Tf 14 144.89 Td (? [ ] Entscheidung dokumentiert \(weiter, anpassen, einstellen\).) Tj ET
+BT /F1 9.5 Tf 14 122.39 Td (**"Nicht automatisieren"-Liste \(mindestens\)**) Tj ET
+BT /F1 9.5 Tf 14 99.89 Td (? Verträge, Angebote mit verbindlichen Zusagen, Beschwerden, Zahlungen, Steuern.) Tj ET
+BT /F1 9.5 Tf 14 83.39 Td (? Gesundheits-, Therapie- oder Personenbezogene Inhalte ohne Grundlage.) Tj ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 100 0 R /F2 101 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 3066 >>
+stream
+BT /F1 9.5 Tf 14 791.89 Td (? Alles, was nach "laut KI" klingt, aber nicht geprüft ist.) Tj ET
+BT /F1 9.5 Tf 14 775.39 Td (? Automatische Versendungen ohne Freigabe.) Tj ET
+BT /F1 9.5 Tf 14 752.89 Td (**Daten und Zugriffe**) Tj ET
+BT /F1 9.5 Tf 14 730.39 Td (Nutze Dienste mit einer klaren Datenrichtlinie, begrenze Zugriffe, aktiviere Zwei-Faktor-) Tj ET
+BT /F1 9.5 Tf 14 713.89 Td (Authentifizierung, exportiere regelmäßig. Behandle Daten als vertraulich, auch wenn der) Tj ET
+BT /F1 9.5 Tf 14 697.39 Td (Ablauf automatisiert läuft. Dieses Startkit ersetzt keine Rechts- oder Steuerberatung.) Tj ET
+BT /F1 9.5 Tf 14 674.89 Td (**Qualitätsregeln**) Tj ET
+BT /F1 9.5 Tf 14 652.39 Td (? Menschliche Freigabe bei allem, was nach außen geht.) Tj ET
+BT /F1 9.5 Tf 14 635.89 Td (? Keine erfundenen Bewertungen, Zahlen oder Erfolgsgeschichten.) Tj ET
+BT /F1 9.5 Tf 14 619.39 Td (? Keine Heil-, Gesundheits- oder Einkommensversprechen.) Tj ET
+BT /F1 9.5 Tf 14 602.89 Td (? Ergebnisse können variieren; Prüfen bleibt Teil des Prozesses.) Tj ET
+BT /F1 9.5 Tf 14 580.39 Td (---) Tj ET
+BT /F2 14.0 Tf 14 547.89 Td (Quellen und Fundstellen) Tj ET
+BT /F1 9.5 Tf 14 523.89 Td (? S1 - Reddit r/automation, "90% of small businesses can't use Make or n8n?":) Tj ET
+BT /F1 9.5 Tf 14 507.39 Td (https://www.reddit.com/r/automation/comments/1uqn3ex/unpopular_opinion_90_of_small_businesses_cant_use/) Tj ET
+BT /F1 9.5 Tf 14 490.89 Td (? S2 - Reddit r/n8n, "6 months as freelancer in workflow automation, my takes":) Tj ET
+BT /F1 9.5 Tf 14 474.39 Td (https://www.reddit.com/r/n8n/comments/1m788m8/6_months_as_freelancer_in_workflow_automation_my/) Tj ET
+BT /F1 9.5 Tf 14 457.89 Td (? S3 - Reddit r/AI_Agents, "What is one AI agent workflow that looked useful but turned out to be) Tj ET
+BT /F1 9.5 Tf 14 445.39 Td (a bad idea?":) Tj ET
+BT /F1 9.5 Tf 14 428.89 Td (https://www.reddit.com/r/AI_Agents/comments/1wd8ylb/what_is_one_ai_agent_workflow_that_looked_useful/) Tj ET
+BT /F1 9.5 Tf 14 412.39 Td (? S4 - Reddit r/PromptEngineering, "most prompt libraries make your prompts worse":) Tj ET
+BT /F1 9.5 Tf 14 395.89 Td (https://www.reddit.com/r/PromptEngineering/comments/1vdpcz3/unpopular_opinion_most_prompt_libraries_make_your/) Tj ET
+BT /F1 9.5 Tf 14 379.39 Td (? S5 - Reddit r/PromptEngineering, "Have you used or built a prompt library?":) Tj ET
+BT /F1 9.5 Tf 14 362.89 Td (https://www.reddit.com/r/PromptEngineering/comments/1lutl3p/have_you_used_or_built_a_prompt_library/) Tj ET
+BT /F1 9.5 Tf 14 346.39 Td (? S6 - Reddit r/Solopreneur, Kommentar zur Diskussion über KI-Automaten für Solo-Business:) Tj ET
+BT /F1 9.5 Tf 14 329.89 Td (https://www.reddit.com/r/Solopreneur/comments/1rkcl8n/comment/o8jr3kr/) Tj ET
+BT /F1 9.5 Tf 14 313.39 Td (? S7 - Intent Hat, "AI Prompting in 2026":) Tj ET
+BT /F1 9.5 Tf 14 296.89 Td (https://intenthat.com/ai-prompting-in-2026/) Tj ET
+BT /F1 9.5 Tf 14 274.39 Td (Die Aussagen dieses Produkts leiten sich aus diesen Fundstellen ab; sie sind keine Garantie) Tj ET
+BT /F1 9.5 Tf 14 257.89 Td (für Ergebnisse und keine individuelle Beratung.) Tj ET
+
+endstream
+endobj
+100 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+101 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 102
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000140 00000 n 
+0000000286 00000 n 
+0000003755 00000 n 
+0000003901 00000 n 
+0000007754 00000 n 
+0000007900 00000 n 
+0000011541 00000 n 
+0000011688 00000 n 
+0000015165 00000 n 
+0000015313 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000000000 00000 n 
+0000018432 00000 n 
+0000018504 00000 n 
+trailer
+<< /Size 102 /Root 1 0 R >>
+startxref
+18581
+%%EOF

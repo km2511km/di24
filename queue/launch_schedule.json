@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "min_gap_hours": 24,
+  "max_products_per_window": 1,
+  "last_upload_timestamp": null,
+  "slots": {
+    "slot_1": {
+      "opportunity_id": "A1",
+      "status": "ALLOWED_NOW",
+      "allowed_at": "2026-12-12T12:19:16Z",
+      "launched_at": null,
+      "package_path": "output/06_digistore24_package.json",
+      "note": "#1-Gewinner (A1), INITIAL_BUILD, Upload noch nicht erfolgt"
+    },
+    "slot_2": {
+      "opportunity_id": "C1",
+      "status": "QUEUED",
+      "allowed_at": null,
+      "launched_at": null,
+      "package_path": null,
+      "note": "Folgeslot nach A1 — C1 (Hauswartung im Jahreslauf)"
+    },
+    "slot_3": {
+      "opportunity_id": null,
+      "status": "QUEUED",
+      "allowed_at": null,
+      "launched_at": null,
+      "package_path": null,
+      "note": "Folgeslot nach Ablauf von 24h"
+    },
+    "slot_4": {
+      "opportunity_id": null,
+      "status": "QUEUED",
+      "allowed_at": null,
+      "launched_at": null,
+      "package_path": null,
+      "note": "Folgeslot nach Ablauf von 24h"
+    },
+    "slot_5": {
+      "opportunity_id": null,
+      "status": "QUEUED",
+      "allowed_at": null,
+      "launched_at": null,
+      "package_path": null,
+      "note": "Folgeslot nach Ablauf von 24h"
+    }
+  },
+  "updated_at": "2026-12-12T12:19:16Z",
+  "produkt": {
+    "produkt_id": "A1",
+    "version": "1.0",
+    "package_path": "output/06_digistore24_package.json"
+  }
+}
